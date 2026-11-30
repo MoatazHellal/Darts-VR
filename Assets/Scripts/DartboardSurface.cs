@@ -40,8 +40,13 @@ public class DartboardSurface : MonoBehaviour
             boardCenter.up
         );
 
+        // Physical distance from the board center
         float distance =
             new Vector2(x, y).magnitude;
+
+        // Account for the dartboard scale
+        float scale =
+            Mathf.Abs(boardCenter.lossyScale.x);
 
         float angle =
             Mathf.Atan2(x, y) * Mathf.Rad2Deg;
@@ -56,28 +61,29 @@ public class DartboardSurface : MonoBehaviour
         int score;
         string zone;
 
-        if (distance > doubleOuterRadius)
+        // Score calculation with scaled radii
+        if (distance > doubleOuterRadius * scale)
         {
             score = 0;
             zone = "Outside";
         }
-        else if (distance <= innerBullRadius)
+        else if (distance <= innerBullRadius * scale)
         {
             score = 50;
             zone = "Bullseye";
         }
-        else if (distance <= outerBullRadius)
+        else if (distance <= outerBullRadius * scale)
         {
             score = 25;
             zone = "Outer Bull";
         }
-        else if (distance >= doubleInnerRadius)
+        else if (distance >= doubleInnerRadius * scale)
         {
             score = sectorScore * 2;
             zone = $"Double {sectorScore}";
         }
-        else if (distance >= tripleInnerRadius &&
-                 distance <= tripleOuterRadius)
+        else if (distance >= tripleInnerRadius * scale &&
+                 distance <= tripleOuterRadius * scale)
         {
             score = sectorScore * 3;
             zone = $"Triple {sectorScore}";

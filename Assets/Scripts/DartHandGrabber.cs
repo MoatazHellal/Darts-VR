@@ -38,6 +38,8 @@ public class DartHandGrabber : HandTrackingBehaviour
 
     [SerializeField] private FeedbackModule feedbackModule;
 
+    public Transform HeldDart => held != null ? held.transform : null;
+
     // ==========================================
     // EXPERIMENT CONFIGURATION
     // ==========================================
@@ -262,13 +264,12 @@ public class DartHandGrabber : HandTrackingBehaviour
     // ==========================================
     // DART GRAB
     // ==========================================
-
     private void TryGrab(Pose pinch)
     {
         var recorder = TrialRecorder.Instance;
 
-        if (recorder != null &&
-            !recorder.CanInteract)
+        // Respect experimental phase restrictions
+        if (recorder != null && !recorder.CanInteract)
         {
             return;
         }
@@ -282,22 +283,27 @@ public class DartHandGrabber : HandTrackingBehaviour
         );
 
         Rigidbody best = null;
-
+        DartGrip bestGrip = null;
         var bestDistance = float.MaxValue;
 
         for (var i = 0; i < count; i++)
         {
-            var body =
-                overlaps[i].attachedRigidbody;
+            var body = overlaps[i].attachedRigidbody;
 
-            if (body == null ||
-                HeldDarts.Contains(body))
+            if (body == null || HeldDarts.Contains(body))
+            {
+                continue;
+            }
+
+            // New grip validation from the guidance module
+            if (!body.TryGetComponent<DartGrip>(out var grip) ||
+                !grip.CanGrab ||
+                grip.GrabPoint == null)
             {
                 continue;
             }
 
             // Do not grab previously released darts
-
             if (body.TryGetComponent<ThrowData>(
                 out var candidateData))
             {
@@ -310,41 +316,33 @@ public class DartHandGrabber : HandTrackingBehaviour
             }
 
             var distance =
-                (body.position -
-                 pinch.position).sqrMagnitude;
+                (body.position - pinch.position).sqrMagnitude;
 
             if (distance < bestDistance)
             {
                 best = body;
+                bestGrip = grip;
                 bestDistance = distance;
             }
         }
 
-        if (best == null)
+        if (best == null || bestGrip == null)
             return;
 
-        best.TryGetComponent<ThrowData>(
-            out var throwData
-        );
+        best.TryGetComponent<ThrowData>(out var throwData);
 
         // Reset previous release data
-
         if (throwData != null)
         {
             throwData.ResetReleaseData();
         }
 
         // Start experimental recording
-
-        if (recorder != null &&
-            recorder.RecordingEnabled)
+        if (recorder != null && recorder.RecordingEnabled)
         {
             if (throwData == null)
             {
-                Debug.LogError(
-                    "ThrowData missing on dart."
-                );
-
+                Debug.LogError("ThrowData missing on dart.");
                 return;
             }
 
@@ -353,7 +351,6 @@ public class DartHandGrabber : HandTrackingBehaviour
         }
 
         // Original pickup mechanism
-
         if (best.TryGetComponent<DartPickupNotifier>(
             out var notifier))
         {
@@ -364,44 +361,32 @@ public class DartHandGrabber : HandTrackingBehaviour
 
         HeldDarts.Add(best);
 
+        // Tracking loss monitoring
         lastValidTrackingTime =
             Time.realtimeSinceStartupAsDouble;
 
         trackingInterrupted = false;
 
+        // Disable physics while holding the dart
         heldInterpolation = best.interpolation;
 
         best.isKinematic = true;
 
-        best.interpolation =
-            RigidbodyInterpolation.None;
+        best.interpolation = RigidbodyInterpolation.None;
 
-        if (best.TryGetComponent<DartGrip>(
-            out var grip) &&
-            grip.GrabPoint != null)
-        {
-            DartMath.ComputeGripHold(
-                best.transform,
-                grip.GrabPoint,
-                gripPositionOffset,
-                gripRotationOffset,
-                out holdLocal.position,
-                out holdLocal.rotation
-            );
-        }
-        else
-        {
-            holdLocal = DartMath.ToLocal(
-                pinch,
-                new Pose(
-                    best.transform.position,
-                    best.transform.rotation
-                )
-            );
-        }
+        // Use the validated grip
+        DartMath.ComputeGripHold(
+            best.transform,
+            bestGrip.GrabPoint,
+            gripPositionOffset,
+            gripRotationOffset,
+            out holdLocal.position,
+            out holdLocal.rotation
+        );
 
         ApplyHold(pinch);
     }
+
 
     // ==========================================
     // NORMAL RELEASE

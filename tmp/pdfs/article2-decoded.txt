@@ -1,0 +1,3004 @@
+How to Present Game ’ifficulty Choices? 
+Exploring the Impact on Player Experience 
+Jan ’. Smeddinck1, Regan L. Mandryk2, Max V. Birk2, Kathrin M. Gerling3,  
+’ietrich Barsilowski1, Rainer Malaka1 
+1’igital Media Lab, TZI, University of Bremen, Germany, lastname@tzi.de 
+2University of Saskatchewan, Saskatoon, SK, CA, firstname.lastname@usask.ca 
+3University of Lincoln, Lincoln, UK, kgerling@lincoln.ac.uk  
+ 
+ABSTRACT 
+Matching game difficulty to player ability is a crucial step 
+toward a rewarding player experience, yet making difficulty 
+adjustments =that =are =effective =yet =unobtrusive =can =be 
+challenging. This paper examines the impact of automatic 
+and =player-initiated =difficulty =adjustment =on =player 
+experience =through =two =studies. =In =the =first =study, =40 
+participants played the casual game THYFTHYF either in 
+motion-based =or =sedentary =mode, =using =menu-based, 
+embedded, or automatic difficulty adjustment. In the second 
+study, we created an adapted version of the commercially 
+available game fl0w to allow us to carry out a more focused 
+study of sedentary casual play. Results from both studies 
+demonstrate that the type of difficulty adjustment has an 
+impact on perceived autonomy, but other player experience 
+measures =were =not =affected =as =expected. =Our =findings 
+suggest that most players express a preference for manual 
+difficulty choices, but that overall game experience was not 
+notably impacted by automated difficulty adjustments. 
+Author Keywords 
+Game =difficulty; =player =experience; =game-user =research; 
+flow; dynamic difficulty adjustments; feedback.  
+INTRO’UCTION 
+Research has demonstrated a breadth of benefits of games, 
+for example, on player cognition [22], physical health [33], 
+and =general =well-being =[44]. =Therefore, =games =are =now 
+targeting broad audiences with heterogeneous expectations 
+and =abilities. =Particularly =in =the =area =of =serious =games, 
+researchers and designers are often addressing audiences 
+with =special =needs, =for =example, =young =children =[21], 
+people with =disabilities =[25,28], =or =older =adults =[23]. A 
+crucial step in this process is ensuring that games meet the 
+needs =of =players =to =provide =a =positive, =empowering 
+experience. To this end, it is important to provide balanced 
+gameplay that does not overwhelm individual players by 
+being too challenging and that enables players of different 
+abilities to play together [26]. Balancing game settings to 
+achieve captivating experiences that can harness the full 
+motivational =potential =of =games =is =challenging, =and 
+previous work has only begun to explore this area. Manual 
+difficulty =choices, =typically =presented =as =menu =settings, 
+have long been an important element of games [11]. In 
+addition to predefined difficulty level choices that change 
+the base level for usually ongoing difficulty increases as a 
+game progresses, dynamic difficulty adjustments (’’A) in 
+games can improve =gameplay =[30]. A growing body of 
+work is concerned with automated difficulty adjustments, 
+which not only promise to reduce the burden placed on 
+players and avoid breaking the magic circle – the special 
+place in time and space created by a game [29,43] – but 
+also bear the potential to influence a large amount of fine-
+grained variables. However, selecting matching settings for 
+individual =players =is =a =complex =problem, =involving =the 
+unpredictability =of =human =agents =and =the =variety =and 
+interplay of game settings. 
+Thus, =recent =work =suggests =improvements =in =manual 
+difficulty =choices =that =can =also =interact =with =dynamic 
+difficulty adjustment [11,12]. Based on flow theory [16], 
+the work highlights the challenge of difficulty balancing 
+and =adjustments =in =games =with =an =emphasis =on =the 
+importance of enabling =personal =control whilst retaining 
+autonomy and avoiding interrupting the flow of an activity, 
+leading to the concept of =player-oriented difficulty =choices 
+that =are =embedded =within =the =game =world =[11]. =While 
+related work presents a theoretical basis for the interaction 
+with =game =difficulty =choices, =we =found =no =reported 
+empirical evaluations on this topic. 
+Stemming =from =our =research =in =the =area =of =full-body 
+motion-based games for health, we were interested in the 
+question: ="’o =different =modes =of =presenting =difficulty 
+choices =impact =the =player =experience?"= =The =concept =of 
+player-oriented difficulty choices suggests the method of 
+embedding the choices in a way that blends with the game 
+world, while the most common solution employed in games 
+on the market are difficulty settings in classic menus that 
+may adhere roughly with the visual style of the game, but 
+do =not =blend =with =the =regular =game =interaction =or 
+mechanics. Games with ’’A frequently offer no additional 
+difficulty choices. 
+Permission to make digital or hard copies of all or part of this work for personal o=r
+classroom use is granted without fee provided that copies are not made or distributed
+for profit or commercial advantage and that copies bear this notice and the full
+citation on the first page. Copyrights for components of this work owned by others
+than the author(s) must be honored. Abstracting with credit is permitted. To cop=y
+otherwise, or republish, to post on servers or to redistribute to lists, requires prio=r
+specific permission and/or a fee. Request permissions from Permissions@acm.org. 
+CHI
+16, May 07 - 12, 2016, San Jose, CA, USA 
+Copyright is held by the owner/author(s). Publication rights licensed to ACM. 
+ACM 978-1-4503-3362-7/16/05«$15.00 
+’OI: http://dx.doi.org/10.1145/2858036.2858574. 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5595
+©=the=~uthorsI=OMNRK=qhis=is=the=~uthors=version
+of=the=workK=ft=is=posted=here=for=your=person~l
+useK=kot=for=redistributionK
+qhe=deﬁnitive=version=w~s=published=~sW
+pmeddinckI=gK=aKI=j~ndrykI=oK=iKI=_irkI=jK=sKI
+derlingI=hK=jKI=_~rsilowskiI=aKI=C=j~l~k~I=oK
+EOMNSFK=eow=to=mresent=d~me=aifficulty=`hoices\W
+bxploring=the=fmp~ct=on=ml~yer=bxperienceK
+mroceedings=of=the=OMNS=`ef=`onference=on=eum~n
+c~ctors=in=`omputing=pystemsI=RRVR–RSMTK
+httpsWLLdoiKorgLNMKNNQRLOURUMPSKOURURTQ
+We test the hypothesis that =embedded difficulty choices 
+lead =to =a =better =overall =player =experience =by =retaining 
+autonomy and control, and by avoiding interruptions of the 
+gaming that endanger immersion or might force players out 
+of =the =magic =circle =when =compared =to =traditional menu 
+difficulty =choices =or =automatic =difficulty =adjustments 
+without interaction options. Our work contributes empirical 
+insights relating to the impact of different modalities for 
+interacting =with =game =difficulty =choices =on =player 
+experience and preferences.  
+BACKGROUN’ 
+Getting the level of challenge to match the capabilities and 
+needs =of =a =player =is =a =core =element =of =good =player 
+experience. =This =has =long =been =discussed =in =game user 
+research [14], and the most cited psychological foundation 
+on the balance of challenges and skills is flow theory [16]. 
+Flow in Games 
+Csikszentmihalyi [17] describes flow as state of being fully 
+‡in the zone· when engaging with an activity. This can 
+have =positive =effects, =such =as =increased =motivation =to 
+perform an activity again, which may be explained through 
+a feeling of enjoyment related to evolutionary benefits of 
+performing =certain =activities =[17]. =The =most =prominent 
+precondition that is required if flow is to be achieved is an 
+optimal balance of risk of failure (in games e.g., losing a 
+move, a life, a level, or the entire game) and the chance to 
+attain the goals =(in =games e.g., =winning some points, a 
+bonus, a level, or the entire game) when performing an 
+activity =[41]. =The =entire =set =of =conditions =that =are 
+prerequisites for flow experiences are in short: clear goals, 
+immediate feedback, match of challenges and skills, action 
+and awareness merge, concentration on the task at hand, 
+sense of potential and control, loss of self-consciousness, 
+sense of time altered; resulting in an experience becoming 
+autotelic [17]. Seeing these conditions, it is not surprising 
+that Csikszentmihalyi frequently uses games as examples of 
+activities that can induce flow. Related work lists explicit 
+examples of how the facilitating factors for flow are present 
+in games [13,31,48]. Because the balance of challenge and 
+skills is an important precondition, and skills differ between 
+people, it becomes clear why balancing challenges is such 
+an important aspect of game design [41]. It also becomes 
+clear why most games still offer manual difficulty choices 
+in setting menus: even after iterative testing and balancing, 
+average solutions are likely suboptimal.  
+’ifficulty Choices in Games 
+Game difficulty choices that are presented in menus with 
+typical labels such as ‡easy, medium, hard· can be found 
+even in very early and simple games. The ‡classic way to 
+present difficulty choices· has arguably evolved largely as a 
+matter of technical circumstance and the prominent use of 
+difficulty selection menus today is arguably the result of 
+established =customs. =Although =manual =– =i.e., =explicit =– 
+feedback =has =been =used =for =difficulty =adjustments =with 
+unusual input =modalities (such as biofeedback), and has 
+shown increased immersion and affect [34], menus with 
+multiple levels of one monolithic and unspecific parameter 
+remain the most common form of difficulty choice UI. 
+’ynamic ’ifficulty Adjustments and User-guidance 
+Because the difficulty of a game is often the product of 
+many different game variables, and because it can change 
+from one moment to the next, manual difficulty choices are 
+not =always =compatible =with =seeking =the =optimal =game 
+experience. =’ynamic =difficulty =adjustments= =(’’A) =that 
+automatically adjust difficulty based on threshold heuristics 
+[30], =or =on =machine =learning =models =[18], =have =been 
+explored as a reasonable alternative. Such systems have 
+even been used in regular consumer games, such as =Half-
+Life 2 and Max Payne [1,3] and in serious games [2,47]. 
+There are great potential benefits to ’’A, such as high 
+frequency and detailed adjustments [3,30], and in theory 
+they merely require an adequate =performance =evaluation 
+and an adjustment mechanism [1]. However, ’’A adoption 
+faces challenges, because decisions that contradict the will 
+of the players are potentially harmful to player experience, 
+and in the details of the implementation, assessing affective 
+states is hard [32], especially when the tools should be 
+unintrusive. Balancing adjustment mechanisms is extremely 
+challenging =due =to =the =very =personalized =nature =of =the 
+outcomes. =Especially =when =first =confronted =with =a =new 
+player, be it for balancing between players, or for adjusting 
+the =difficulty =for =an =individual =player, =such =’’A =or 
+adaptive systems suffer from cold-start problems. Even if 
+the cold-start problems can be overcome and players are 
+provided with a well-matched player experience that results 
+in =continued =play, =adaptive =systems =suffer =the =risk =of 
+getting stuck in local extrema, or alternatively of enacting 
+strongly =fluctuating =difficulty =settings =(rubber =banding), 
+which may result in unacceptably balanced play sessions. 
+Asking players to provide explicit feedback can provide a 
+direction and extent of settings that supports a ’’A system 
+to function well. Existing work on user-guided adaptive 
+systems =focuses =on =which =information =the =guidance 
+provides and how it can improve the system [9,50]. User 
+modeling and adaptive systems work also looks at explicit 
+feedback =for =user-guidance =under =the =term =(advisory) 
+dialogue / communication [37] and some approaches are 
+explicitly built around flow theory, with boredom [8] and 
+frustration =[27] =as =critical =measures. =However, while =in 
+traditional software having an explicit dialogue about the 
+adaptive system may often be acceptable, in games, this 
+might endanger immersion [11]. It is therefore important to 
+consider the effects that the presence and presentation of 
+manual difficulty choices have on game user experience. 
+’ifficulty Choices and Flow in Games 
+Flow =in =games =has =been =discussed =by =a =number =of 
+researchers in the field [11,13,48]. In this work, we focus 
+on the work by Chen, as the concept of player-oriented 
+(embedded) difficulty choices was introduced in this work 
+[11,12]. He builds on arguments for ’’A, suggesting that 
+frequent difficulty adjustments can support flow in games, 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5596
+and =that =allowing =players =to =exert =user-guidance =by 
+providing explicit feedback can provide a feeling of ‡being 
+in control· and can also inform more adequate adaptations. 
+Chen is cautious that frequent interactions with difficulty 
+setting menus might be disruptive to being immersed in a 
+game, which would in-turn be detrimental to experiencing 
+flow, =and =so =he =develops =the =concept =of =embedded 
+difficulty choices, which are implemented in such a manner 
+that they blend with the actual game, so that the feeling of 
+being in control as an autonomous actor is provided, while 
+players remain in the magic circle [29] of the game world. 
+In his line of arguments, Chen relies heavily on flow theory 
+and the theoretical advantages of the embedded difficulty 
+choice approach intuitively appear coherent in this light. He 
+also =presents an informal =study with =two games (called 
+Traffic Light and fl0w) to underline the arguments, with the 
+latter =one =being =specifically =designed =to =implement 
+embedded =difficulty choices. =However, despite the large 
+number of references to the work in related literature (> 500 
+references), we could not find an empirical investigation of 
+the effects of embedding player difficulty choices into the 
+core of the interactive experience (or player-oriented ’’A). 
+Self-’etermination Theory and Flow 
+Considering the prerequisites for flow, embedded difficulty 
+choices appear prone to be supportive of flow experiences. 
+However, the benefits can also be reasoned based on other 
+motivational =theories, =such =as =self-determination =theory, 
+which may be beneficial due to the following reasons: 
+Flow =as =an =indicator =for =player =experiences =is =highly 
+debated =and =‡it =simplifies =the =dynamics =of =intrinsic 
+motivation· [17] (p. 83), whereas =the =self-determination 
+theory (S’T) approach has seen growing adoption in player 
+experience =research =[6,7,46]. =S’T =in =games is =assessed 
+using the Player =Experience of =Needs =Satisfaction (PENS) 
+questionnaire [42], and results in subscales that can directly 
+inform game design decisions as opposed to the common 
+flow scales [36,49]; flow is a multi-dimensional construct 
+and a matter of present experience – a process variable – 
+that is difficult to measure [5]. For example, the levels of 
+satisfaction of autonomy or competence have been shown 
+to be good indicators of the motivational power of games 
+[40], =and =they =are linked =to =‡feeling =in =control·. =Links 
+between =flow =and =S’T =and =its =measures =for =intrinsic 
+motivation =have =been =discussed =in =related =work =[42] 
+making connections via the aspect of presence / immersion. 
+Csikszentmihalyi =also =acknowledges =similarities =between 
+flow and S’T, highlighting the aspect of autonomy. In his 
+view, flow theory arose from an interest in what propels 
+people to initiate or continue actions because they enjoy the 
+performance in the present [17], while other theories (such 
+as needs satisfaction) are more outcome oriented. If S’T 
+and flow theory set a different emphasis (in which S’T is 
+concerned with the preconditions and building factors for 
+intrinsic motivation, and flow theory is concerned with the 
+current and sustained experience of intrinsically motivated 
+activities), =then =arguably =the =major =S’T =dimensions =of 
+competence =and =autonomy =needs =satisfaction =can =be 
+interpreted as provisions for flow experiences, mapping in 
+particular to balance of challenge and skills and the sense of 
+potential and control. 
+EXPECTE’ IMPACT OF ’IFFICULTY CHOICE MO’ES 
+Based =on =this =theoretical =background, =we =explore 
+approaches to game difficulty adjustment in a comparative 
+study with three conditions and the following expectations: 
+Menu – Players select one option from multiple levels of a 
+single difficulty parameter that is presented with through a 
+classic WIMP (windows, icons, menus, pointer) interface. 
+HmA1: Players will experience higher levels of =autonomy 
+relative to conditions without explicit choices (here: auto). 
+HmB1: Players will experience reduced presence / immersion 
+relative to conditions where the gaming experience is not 
+interrupted by elements that do not blend seamlessly with 
+the game world (here: embedded and auto). 
+Auto =– =An =implementation =of =dynamic =difficulty 
+adjustments that are performed automatically and where the 
+players =are not =able to =make explicit difficulty =choices. 
+HaA1: Players will experience reduced levels of =autonomy 
+relative =to =conditions =with =explicit =difficulty =choices. 
+HaB1: =Players =will =experience =increased =presence =/ 
+immersion =relative =to =conditions =where =the =gaming 
+experience =is interrupted by =elements =that =do =not =blend 
+seamlessly with the game world (here: menu). 
+Embedded – Building on the approach of player-oriented 
+difficulty =choices =[11], =players =make =explicit =difficulty 
+choices =by =interacting =with =the =game world, integrating 
+closely with the visual design and game mechanics. = 
+HeA1: Players will experience increased levels of =autonomy 
+relative to conditions where explicit difficulty choices are 
+not possible (here: auto). 
+HaB1: =Players =will =experience =increased =presence =/ 
+immersion =relative =to =conditions =where =the =gaming 
+experience =is interrupted by =elements =that =do =not =blend 
+seamlessly with the game world. 
+These assumptions were considered most reasonable based 
+on =related =work, =while =other =effects =were =also =deemed 
+possible. In the =auto condition, for example, with a ’’A 
+system in place, control over difficulty is executed by the 
+system. This may be appreciated by the players, if they are 
+not interested in executing control over this aspect of their 
+interactive =experience =and =the =system =does =not =make 
+obvious mistakes. Yet, players might also (to an extent) 
+appreciate full control over those aspects of the system [45]. 
+Conditions with manual (explicit) control might also have 
+an =impact =on =perceived =competence =need =satisfaction; 
+although, in this case, the direction does not appear clear. 
+The impact might be positive (due to perceived control of 
+the system), or negative (e.g. due to becoming aware of 
+requiring ‡easier· settings). We therefore opted to include 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5597
+competence in our measures but did not attach a directed 
+hypothesis during our investigation.  
+We were motivated to this research by our ongoing efforts 
+in =the =area =of =motion-based =games =for =health. =With 
+applications =in =the =context =of =therapy =(where =extrinsic 
+motivation =and =heteronomy =play =an =important =role) =re-
+gaining competence and autonomy (thus boosting intrinsic 
+motivation) can be valuable. On the other hand, matching 
+the individual capabilities and needs of different members 
+of very heterogeneous target groups is especially important 
+in =such =use =cases =and =could =benefit =from =the =timely 
+adjustment of multiple parameters, calling for automated 
+support with difficulty choices. In this light, the concept of 
+embedded feedback bears the promise that expression takes 
+place in an unobtrusive manner, as a meaningful part of the 
+interactions with the game world. 
+STU’Y =1: =THE =IMPACT =OF =’IFFERENT =INTERACTION 
+STYLES FOR GAME ’IFFICULTY CHOICES 
+In order to explore the impact of different modalities for 
+game =difficulty =choices =on =the =player =experience, =we 
+conducted a study based on a casual skill game called =The 
+Higher =You =Fly, =The =Harder =You =Fall (THYFTHYF). In 
+order to attain connectivity of the findings to our ongoing 
+research on full-body motion-based games, the study was 
+implemented as a mixed design with a two level between-
+groups independent variable of =controller type being either 
+motion-based =input, or =gamepad =input and a three level 
+within-subjects independent variable game difficulty choice 
+interaction modality. For the purpose of this paper we focus 
+on the within-subjects analysis of the =gamepad group and 
+only remark on selected between group comparisons. 
+ =  
+Figure 1. Two screenshots of the game THYFTHYF taken at 
+different height (progress) levels show common game objects. 
+’esign 	 Implementation 
+The game was selected to fulfill a number of requirements: 
+It should transparently and immediately reflect changes in 
+player performance, in order to assure that players would 
+experience effects of their difficulty choices. This includes 
+offering =dense =in-game =and =post-game =audio-visual 
+feedback. =The =game =was =also =balanced =following =pilot 
+study =runs =to =include =the =possibilities =of =feeling 
+overstrained, or of losing, even within a short time. 
+In the game THYFTHYF, the player controls a bird player 
+character (PC) with the goal to fly as high as possible whilst 
+collecting points on the way (cf. Figure 1). It can be played 
+with two types of controls: motion-based control, where the 
+player is tracked with a Kinect (v1) and has to move her/his 
+arms, mimicking the motion with which a bird flaps its 
+wings and =gamepad =control (here: XBOX360 controller), 
+where =the =player =repeatedly =pushes =and =releases =the 
+continuous trigger buttons, also mimicking the motion with 
+which a bird flaps its wings. The game world is composed 
+of tiles. Each tile belongs to one of three classes: ground, 
+sky and space. At runtime, the tiles are procedurally placed 
+and =populated =with =‡good =items·, =which =increase =the 
+player¶s score if they are collected by hitting them with the 
+player =character =and =‡enemies·, =which =hurt =the =player 
+character when contacted and give a sideways impact to the 
+player character that reduces the current balance. The PC 
+can be moved upward by ‡flapping· both wings at equal 
+speed, =where =the =frequency =controls =the =speed. =The 
+direction of flight can be controlled by executing wing-
+flapping movements with a relatively faster speed on one 
+side (causing the bird to ‡lean· to the opposite side). If the 
+PC leans too far to either side or stops flapping the wings 
+for too long, it falls down a bit and the player loses a life 
+(starting with a supply of five per round). If all lives are 
+lost, the bird falls all the way to the ground and the player 
+has to start flying up again from ground level with newly 
+refreshed lives. These design decisions were made to assure 
+comparable stimuli; the duration was set to 60 seconds per 
+round. The difficulty, realized by changing speed, balance 
+support and of bad/good objects, increases with increasing 
+height in the level as offsets of base parameters that were 
+influenced by the manual or automatic difficulty choices. 
+After each round, a summary screen showed the final score. 
+’ifficulty Choice Interaction Modalities 
+A player-oriented embedded =difficulty choice =mode was 
+implemented in the form of five different start boosts that 
+reflected the five levels present in the alternative difficulty 
+selection menu (cf. Figure 2). Selections in the difficulty 
+menu would be reflected in a different duration of a jetpack 
+starting =boost. =Higher =boosts =would =result =in =increased 
+difficulty =settings, whereas =lower =boosts result =in =lower 
+difficulty =settings. =Both =modalities =were =invoked =at =the 
+beginning of =each =round =in =order =to =assure =comparable 
+exposure. The player would also receive a boost start in the 
+’’A only condition without any explicit difficulty choices. 
+’ynamic ’ifficulty Adjustments 
+Performance based ’’A was implemented to allow for a 
+condition without difficulty choices. The mechanism was 
+designed to be limited to a controllable number of effectors, 
+while allowing for distinctly notable adjustments. In the 
+context of the three challenge mechanics that were present 
+in the game (height, collection/avoidance, and balance), the 
+performance metrics were defined as follows: 
+Over the last 5 rounds – weighted by recentness –, the 
+height reached, the ratio of bad objects hit, the ratio of good 
+objects collected and the times out of balance were each 
+evaluated by threshold-based heuristics. The balance was 
+set =in =a =way =that =required =the =players =to =perform =at =a 
+challenging level in order to reach the space level, which 
+always started at a fixed height relative to the final starting 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5598
+p
+d
+e
+B
+m
+b
+T
+t
+S
+T
+r
+r
+i
+E
+(
+w
+t
+t
+p
+t
+b
+b
+F
+p
+q
+s
+c
+t
+i
+e
+q
+z
+f
+m
+p
+b
+e
+p
+i
+T
+v
+c
+(
+e
+w
+position (after 
+don¶t =struggle 
+enabling them 
+Before each se
+max speed / f=a
+balance suppor
+Figure 2: Le
+d
+THYFTHYF w
+he XNA 4.0 fr
+Setup 	 Proce
+Trials of the l=a
+recruited from 
+received $10 =C
+llustrates =the 
+English. The pr
+(19f, 21m, age
+who were rand
+he =motion-bas
+hey never play
+play up to thr=e
+hey play more
+between 3 hou
+been gaming si
+Following the 
+participants =w
+questionnaire b
+short introducti
+core game mec
+rials of game=p
+nterspersed =w
+embedded and 
+questionnaires.
+zero effect men
+from analysis a
+modality =cond
+presented =in L
+balance =potent
+effects. =Lastly
+personality trai
+nterview about
+The independe
+vs. sedentary) w
+carrying over =r
+(e.g. of feeling
+exposed in re=g
+while playing m
+a starting boo
+with =‡out-of
+to collect c=o
+ssion, the acco
+all speed, numb
+t (via damping
+eft/right: Embed
+difficulty choice
+was implement
+ramework and 
+edure 
+aboratory study
+the local stude
+CA’ compens
+technical =setu
+rocedure was p
+: M = 26.88, =S
+omly assigned
+sed =(Kinect) g
+y video games 
+ee hours per =w
+e than 35 hour
+urs and 35 ho=u
+ince 10.76 year
+greeting and g
+were =asked 
+before engagin
+ion by demons
+hanics. Each s
+play consisting
+with =a =difficul
+menu, follow
+The fourth (a
+nu choice place
+and report for 
+ditions =embed
+Latin =square r
+tial =learning-, 
+y, =the =parti=c
+it index and r=e
+t experiences a
+nt variable of 
+was added to t
+results, becaus
+g more / less i=n
+gard to one¶s =p
+motion-based g
+ost), and to as=s
+f-balance· =eve
+oi=n=s=,= w=h=i=l=e= av
+ording difficult
+ber of bad / g=o
+g) were adjuste
+ 
+dded difficulty 
+e in THYFTHY
+ted in C# bas=e
+the Kinect 1.8 
+y lasted about 
+ent body, and 
+sation for thei=r
+up. =The =study
+performed with
+S’ = 5.79, mi
+d to the sedenta
+group. =Four p
+in a typical we
+week and two 
+s/week, with t
+urs a week ga=m
+rs on average (
+gathering of in
+to =complete
+ng in a warm=u
+stration and ex
+ubject then par
+g of three on=e
+lty =choice =in 
+ed by a fixed 
+nd last) trial a
+ebo condition t
+brevity. The d
+dded, =menu, =a
+randomized =or
+customizatio
+cipants =comp
+esponded to =a
+and preferences
+controller =typ
+the design in o
+se potential in
+n control or au
+physical appea
+games) might 
+sure that playe
+ents =too =muc
+voiding enemie
+ty =parameters
+ood objects, an
+d. 
+choice / menu 
+YF. 
+ed on .NET 3=.
+S’K. 
+60 minutes. W
+each participa
+r time. Figure 
+y =language w
+h 40 participan
+in/max = 18/45
+ary (gamepad) 
+participants =sa
+eek, 16 said th
+participants sa
+he rest spendin
+ming. They hav
+S’ = 6.7). 
+nformed consen
+e =a =pre-stu=d
+up round wit=h
+xplanation of t
+rticipated in fo
+e-minute roun
+the =conditio
+set of pos=t-tri
+lways featured
+that was omitt
+difficulty choi
+and =none w=e
+rder =to =counte
+n- =and =fatigu
+pleted =a =sh=o
+a semi-structur
+s. 
+pe =(motion-bas
+order to facilita
+nteraction effec
+utonomous wh
+arance and ski
+exist. We foun
+ers 
+ch, 
+es. 
+of 
+nd 
+ 
+.5, 
+We 
+ant 
+3 
+was 
+nts 
+5), 
+or 
+aid 
+ey 
+aid 
+ng 
+ve 
+nt, 
+dy 
+h a 
+he 
+our 
+nds 
+ns 
+ial 
+d a 
+ed 
+ice 
+ere 
+er-
+ue-
+ort 
+ed 
+ed 
+ate 
+cts 
+en 
+lls 
+nd 
+no =evi
+reason
+omitted
+design
+feedba
+of gam
+t=h=e= pl
+Players
+difficu
+rounds
+choice 
+mean b
+Measu
+In =ad
+gaming
+(TIPI),
+Affect 
+Player
+questio
+effort-i
+(IMI) 
+S’T to
+(TLX)
+usabili
+was re
+compo
+of intro
+Each q
+particip
+comple
+relative
+differe
+to con
+(includ
+intervi
+prefere
+respon
+usual 
+idence =for m
+s of brevity, =t
+d from this r=e
+ =choices =aro
+ack, which wa=s
+meplay and the 
+layers¶ =volitio
+s =were =infor
+ulty of the gam
+s.= I=t= w=a=s= e=x=p
+in both the me
+before the resp
+Figure 3: T
+ures 
+ddition =to =de
+g preferences, 
+, we measured
+Schedule (PAN
+r =Experience 
+onnaire =(the 
+importance o=f
+[35] were ad=d
+o augment the 
+ was collected
+ity research, as
+ealized either =‡
+onents. The que
+oduction in thi
+questionnaire w
+pant (once afte
+eted once bef=o
+e offset calcu=l
+ences in initial 
+sider their ent
+ding =interface
+ew, =players 
+ence for the dif
+nses to a nu=m
+perception =of
+meaningful =inte
+the analysis o=f
+eport. Notable
+ound =interacti
+s always coll=e
+next (fixed in
+on =to =assure 
+rmed =that =the
+me and would b
+lained =to =them
+enu and the em
+pective conditio
+he technical set
+emographic =b
+and a brief =p
+d affect with th
+NAS) [15], pla
+of =Needs =S=a
+dimensions 
+f =the =Intrinsi
+ded as addition
+PENS results)
+d as a measur=e
+s the interactio
+‡inside· a ga=m
+estionnaires we
+is text and with
+was completed
+er each trial) a
+ore the first =tr
+lations that c=o
+affect. The par
+tire interaction
+e =component
+also =reported
+fficulty choice
+mber of questi=o
+f =– =and =intera
+eraction =effect
+f that group =w
+e fixed variab=l
+ing =with =exp
+ected between 
+tervals) and no
+comparable 
+ey =could =infl
+e asked to do s
+m, =what =each
+mbedded condi
+ons. 
+tup of the study
+background =in
+personality qu
+he Positive =an
+ayer experienc
+atisfaction =(PE
+interest-enjoy
+ic =Motivation 
+nal dimensions
+), and a Task L
+e of frustration
+on with difficu
+me, or with r=e
+ere presented i
+h randomized 
+d multiple time
+and the PANA
+rial in order t=o
+ompensate for 
+rticipants were
+n sessions with
+ts). =Before 
+d =a =ranking 
+e modalities tog
+on items rega=r
+action =with –
+ts =and =for 
+was largely 
+les include 
+plicit =user 
+one round 
+ot based on 
+outcomes. 
+luence =the 
+so between 
+h =difficulty 
+ition would 
+ 
+y. 
+nformation, 
+estionnaire 
+d =Negative 
+ce with the 
+ENS) =[39] 
+yment =and 
+Inventory 
+s rooted in 
+Load Index 
+n rooted in 
+ulty choices 
+egular GUI 
+in the order 
+item order. 
+es by each 
+AS was also 
+o facilitate 
+individual 
+e instructed 
+h the game 
+the =final 
+of =their 
+gether with 
+rding their 
+– =difficulty 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5599
+choices =in =games. =Video =recordings =and =observational 
+protocols completed the data collection. 
+Results 	 Analysis 
+The quantitative experiential measures were analyzed with 
+a general linear model facilitating a mixed design repeated-
+measures analysis of variance (ANOVA) at a significance 
+level of Į = .05 and Mauchly¶s sphericity tests, as well as 
+Bonferroni adjustments prior to post-hoc pairwise t-tests for 
+multiple comparisons. The analysis was performed in R 
+with the =ezStats package for the ANOVA operations, and 
+variances =were =winsorized =[19] =(leveling =outliers =in =the 
+top/bottom .2 quantiles to the trim edge values). The results 
+were =confirmed =using =SPSS =(version =20) =and =are 
+summarized in Table 1 and Table 2. 
+STU’Y 1 
+(PANAS, PENS, IMI) 
+embedded 
+[M (S’)]: 
+menu 
+[M (S’)]: 
+auto 
+[M (S’)]: 
+positive affect =2.95 (.77) =2.96 (.68) =2.94 (.82) 
+positive affect (MB) =3.37 (.74) =3.44 (.75) =3.29 (.74) 
+negative affect =1.59 (.53) =1.58 (.64) =1.54 (.46) 
+competence =2.72 (.9) =2.8 (.7) =2.83 (.81) 
+presence / immersion =2.83 (.74) =2.84 (.73) =2.73 (.71) 
+autonomy =3.07 (.75)
+
+ =2.9 (.74) =2.68 (.9)
+
+ 
+relatedness =2.73 (.68) =2.77 (.75) =2.65 (.97) 
+intuitive control
+ =2.93 (.72) =3.03 (.74) =3.11 (.88) 
+intuitive cont. (MB)
+ =3.52 (.76) =3.57 (.55) =3.57 (.77) 
+interest enjoyment =3.34 (.53) =3.38 (.47) =3.3 (.61) 
+effort-importance  =3.71 (.61) =3.71 (.44) =3.7 (.62) 
+Table 1: Mean (M) and standard deviation (S’) results of 
+study 1. All items were recorded on 5 pt. Likert scales. Group 
+effects comparing between sedentary and motion-based (MB) 
+are indicated with (
+). Within-subjects effects between the 
+embedded, menu, and auto conditions are indicated with (
+
+). 
+There were no significant effects on the positive affect or on 
+the negative affect scale. Notably higher positive affect than 
+negative affect and also higher positive affect in the motion-
+based =(MB) =game =group are in =line with =the following 
+measures and suggest that the scale is sensitive to changes 
+in =affect =caused =by =the =experience =of =playing =different 
+versions of the game. While the lack of significances does 
+not prove the absence of effects, we assume that there are 
+no =large =effects =on affect =between =the =three =conditions, 
+because the means between all conditions are very close. 
+The =PENS =results =on =the competence =and presence =/ 
+immersion dimensions show a similar picture. While the 
+result on competence appeared difficult to predict due to the 
+complex interaction of self-perceived, practical skill and 
+interacting with difficulty =choices, =presence =/ =immersion= 
+could be expected to be lowered in the =menu condition, 
+which was not the case in our sample and the similarity in 
+means suggests an absence of strong effects. There was a 
+significant difference on the PENS =autonomy =dimension 
+(F(2,76) = 5.01, p = .009, gen. =Ș2 = .02 [4], Mauchly not 
+sig.) with post-hoc pairwise comparisons confirming a sig. 
+diff. between embedded and auto (p = .02). This finding can 
+be =seen =as =evidence =to =support =an =increased =sense =of 
+autonomy needs satisfaction in the embedded condition that 
+was predicted based on Chen¶s arguments. However, there 
+is no discernable difference between the =embedded and the 
+menu =condition. =The =PENS =dimensions relatedness =and 
+intuitive =control showed no significant differences on the 
+indep. =variable =difficulty =selection=, =as =expected, =while 
+intuitive control was sig. increased under the =motion-based 
+control condition (F(1,38) = 6.33, p = .016, gen. =Ș2 = .12 
+[4], Mauchly not sig.), which could also be expected, as the 
+game was originally designed to be motion-based. 
+The =IMI =dimensions =interest-enjoyment =and =effort-
+importance showed remarkable similarity in means and no 
+significant =differences, =suggesting =that =both =player 
+enjoyment and motivation were not notably different under 
+the different difficulty choice modalities. 
+STU’Y 1 
+(TLX) 
+embedded 
+[M (S’)]: 
+menu 
+[M (S’)]: 
+auto 
+[M (S’)]: 
+physical demand
+ =.8 (10.33) =.65 (10.93) =1.15 (10.68) 
+phys. dem. (MB)
+ =11.05 (4.76) =8.35 (6.18) =9.5 (6.41) 
+mental demand =2.9 (7.02) =3.15 (7.34) =3.1 (8.5) 
+temporal demand
+ =7.35 (5.37) =7.1 (3.87) =6.75 (3.35) 
+temp. dem. (MB)
+ =2.3 (8.02) =2.35 (8.7) =2.05 (10.45) 
+performance
+ =-1.9 (7.72) =-.3 (8.3) =-1 (9.46) 
+perf. (MB)
+ =3.65 (8.42) =4.15 (7.21) =3.45 (7.07) 
+effort =8.15 (3.82) =8.25 (3.6) =7.4 (5.06) 
+frustration =-.75 (8.4) =-1.65 (8.93) =-1.95 (9.78) 
+Table 2: The mean (M) and standard deviation (S’) results of 
+the TLX in study 1. All items were recorded on 40 pt. Likert 
+scales (range -20 to 20). Group effects comparing between 
+sedentary and motion-based (MB) are indicated with (
+). 
+The =TLX =dimension =physical =demand= =showed =no 
+differences between the within-subject conditions, although 
+the motion-based game group recorded significantly higher 
+physical =demand (F(1,38) = 11.6, p = .002, gen. =Ș2 = .22 
+[4], Mauchly not sig.), providing further evidence for the 
+sensibility =of =the =chosen =measures. =The =TLX mental 
+demand =and =temporal =demand= =dimensions =showed =no 
+significant differences, although the mean of the temp. dem. 
+auto condition appears lowered, which seems reasonable 
+given the lack =of a =manual selection process. =Temporal 
+demand appears sig. decreased in the =motion-based game 
+group (F(1,38) = 5.66, p = .023, gen. =Ș2 = .11 [4], Mauchly 
+not =sig.), =which =cannot =be =explained =by =observable 
+differences in actual time spent and seems contradictory to 
+the =physical =effort =measure, =hinting =at =a =potential 
+interaction with overall motivational effects. There were no 
+sig. =diffs. =on difficulty =choice i=n= t=h=e= T=L=X= performance 
+dimension, =although =there =was =a =sig. =diff. =between 
+sedentary and motion-based (F(1,38) = 4.43, p = .042, gen. 
+Ș2 = .09 [4], Mauchly not sig.), which may be a secondary 
+effect to the observed difference in physical demand. While 
+THYFTHYF appears to be a rather high-=effort game, the 
+final TLX dimensions of =effort and frustration showed no 
+further =sig. =diffs., =hinting =at =a =further =lack =of =notable 
+negative or positive effects of the difficulty choice modality. 
+Interviews 
+In the interviews, three out of four participants said that 
+they like being able to change settings=, as opposed to being 
+more happy just playing the game=. Regarding the difficulty 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5600
+s
+w
+b
+p
+o
+p
+a
+W
+p
+m
+t
+m
+t
+w
+m
+fe
+P
+d
+e
+t
+c
+g
+R
+m
+t
+n
+s
+p
+i
+m
+d
+w
+p
+c
+p
+s
+q
+w
+a
+T
+a
+r
+r
+selection in TH
+way "I =did =like
+because =it =felt 
+played, but I al
+others =expresse
+playing =the =g
+appreciate a br
+When asked =h
+participants me
+make difficulty
+ime, =over firs
+middle, to just 
+hree cases ev=e
+with embedded
+menu). A comm
+felt the previou
+Players express
+difficult they f
+easy (2) over o
+hose =relating 
+controller =type
+generally prefe
+Regarding whe
+made a differen
+hat =their =diffic
+not clearly rep
+say =that =they 
+positive unaske
+dea that the =g
+my =performa=n
+discussion elem
+whether =they 
+positive =about 
+connotations. 
+participants we
+selection =inter
+question items 
+why some part
+adjustments or 
+Figure 4: Ran
+stud
+The ranking of
+after completi=o
+results on the 
+received =sligh
+HYFTHYF, on
+e =being =able =to
+like =I =could =c
+lso liked playin
+ed =notions =su
+ame". =Some 
+road range of (
+how =they =decid
+entioned vario
+y choices =rang
+st =easier =then 
+hard and firs
+en just =random
+d difficulty s=e
+mon notion wa
+s time I played
+sed a broad ran
+found it to pl=a
+okay / all righ=t
+to =difficult 
+e =groups). =20 
+r games to be c
+ether they felt 
+nce, 22 particip
+culty =selections
+ly to this que=s
+noted =differ=e
+ed remarks on 
+ame =difficulty 
+nce". =In =thos
+ments that led 
+like =the idea 
+’’A, =while 
+’uring =the 
+ere eventually 
+raction =moda
+named the c=o
+ticipants expre
+manual adjustm
+nking by partici
+dy 1 (with the g
+f all conditions
+on= o=f= t=h=e t=r=ia
+Friedman ran
+htly =more =fir
+ne participant e
+o =choose =the d
+cater =the =gam
+ng the game its
+uch as: ="=I=
+=m= ju
+participants =a
+(difficulty) setti
+ded =which =diff
+us strategies =t
+ging from =dep
+harder =and =j
+t =easiest, =then
+m =(which was 
+election but n=o
+as "I just did it 
+d it". 
+nge of opinion
+ay the game, r=a
+t to too hard =(4
+controls; =occ
+participants =a
+challenging (o
+that their diff
+pants explicitly
+s made a diffe=r
+stion, while 15
+ences. =Howeve
+the ’’A, suc
+was automatic
+se =parts =of =t
+to players mak
+o=f= ’=’A= i=n= g
+6 =expressed 
+post-study 
+informed abo
+lity =manipula
+onditions, whi
+ssed preferenc
+ments. 
+ipants regardin
+game THYFTH
+s (cf. Figure =4
+als =does =not s
+nk sum test. =W
+rst =rank =pref
+expressed it th
+difficulty =settin
+e= t=o= h=o=w= w=e=ll
+self", while som
+ust =more =hap=p
+added =that =th
+ings. 
+fficulty =to =selec
+they followed 
+pending =on =l=a
+ju=s=t= s=t=a=y= i=n= t
+ =hardest, and 
+only mention
+ot regarding t
+based on how
+ns regarding ho
+anging from to
+4 mentions, 3 
+curring =in =bo
+added =that =th
+r hard). 
+ficulty selectio
+y said they not
+rence. Three d
+5 did not =clear
+er, =some =add
+ch as "=I li=ke=d t
+cally adjusted 
+the =open-end
+king a stateme
+ge=n=e=r=al=, 9= we
+rather =negativ
+interviews, =t
+out the difficu=l
+ation =and =lat
+ich may expl=a
+ces for automat
+ 
+ng preference in
+HYF). 
+4) in compariso
+show =significa
+While embedde
+ferences, =Exa
+his 
+gs 
+l =I 
+me 
+py 
+ey 
+ct, 
+to 
+ast 
+he 
+in 
+ed 
+he 
+w it 
+ow 
+oo 
+of 
+oth 
+ey 
+ns 
+ed 
+did 
+rly 
+ed 
+he 
+to 
+ed 
+ent 
+ere 
+ve 
+he 
+lty 
+ter 
+ain 
+tic 
+n 
+on 
+ant 
+ded 
+act 
+Wilcox
+notable
+While 
+impact
+not =ap
+modali
+of enjo
+lack of
+second
+interes
+STU’Y
+FEE’B
+Results
+especia
+measur
+difficu
+predict
+Howev
+implem
+being a
+especia
+trigger
+integra
+We th
+Chen¶s
+investi
+confirm
+’esign
+In =the 
+atmosp
+c=a=n= ch
+availab
+layers 
+petri d
+of =the 
+clicked
+presen
+organis
+The pl
+by ‡ea
+choice 
+players
+layers 
+piece (
+layer u
+Figure 
+the AS2
+’ifficul
+In =add
+method
+be ope
+mouse 
+’’A m
+auto fr
+selectio
+xon-Pratt Sign
+e contrasts in p
+the findings se
+t on the play=e
+ppear =to =be 
+ity similarly ha
+oyment related
+f significant ef
+dary =or =relate
+st-enjoyment, e
+Y =2: =THE =IM
+BACK EXPLIC
+s =from =study 
+ally =of =the 
+res, which wer
+ulty =choice =m
+tions =that =we
+ver, Chen¶s arg
+mentations. =Ou
+a casual game
+ally =with =reg
+red and how =t
+ated into the =g
+hus repeated t=h
+s =well-known
+igate the unex
+mation for the 
+n 	 Implemen
+game =fl0w, 
+pheric game, th
+hase =and =‡ea
+ble food items 
+of a game w=o
+dish. The playe
+mouse =curso
+d. With increas
+t =in =the =layer
+sm by attemp=t
+layer organism
+ating them· pie
+mode origina
+s to move up 
+of their own 
+(one layer dow
+up; easier) as s
+5. The game 
+S2 source code 
+lty Choice Inter
+dition =to =the 
+d, we implem=e
+ened at any t=i
+button (see =F
+method, relatin
+rom study 1. T
+on=,= a=s=i=d=e= fro
+ned-Rank Tests
+pairwise compa
+eem to support
+er autonomy, p
+impacted =and
+as no notable i
+d measures. =W
+ffects on prese
+ed =experientia
+effort-importan
+PACT =OF =’I
+CITNESS IN CH
+1 showed =a 
+resulting =dir
+re thought to re
+modes. =This 
+e =drew =from 
+guments relate 
+ur g=a=m=e= T=HY
+– bears quite 
+gard =to =how 
+the embedded
+game world a=n
+he study in =a
+n =game =fl0w
+xpected absenc
+effect on auton
+tation 
+which =can =be
+he player contr
+at· =(collide w
+that float arou
+orld that may =h
+er organism mo
+or on screen, 
+sing ‡depth·, o
+rs and =some 
+ting to ‡eat· =s
+m can similarly
+ece-by-piece. T
+ally implemen
+and down th=r
+volition by e=a
+wn; harder) or 
+shown in the =i
+fl0w was conv
+made available
+raction Modalit
+original =embe
+ented a =traditi
+ime during pl=a
+Figure 6), as =w
+ng to the metho
+The most notab
+om =the =select
+s also did no=t 
+arisons. 
+t Chen¶s cautio
+presence/imme
+d =the =difficu
+mpacts on a la
+We were intrig=u
+ence / immersio
+al =measures 
+nce, and affect)
+IFFERENT =L=E
+HEN¶S GAME 
+surprising hom
+rectly =enjoym
+eact to the diffe
+partially =co
+Chen¶s =cons
+directly to his 
+YFTHYF =– w
+a number of d
+difficulty =cho
+d difficulty ch
+nd the game =m
+a comparable 
+w =in =order 
+ce of effects a
+nomy. 
+e =described =as
+rols a microorg
+with =the =mout
+und in multiple
+have been ima
+oves towards th
+when =the left
+other microorg
+will =attack =th
+some of its c=o
+y ‡fight· other 
+The embedded
+nted in the g=a
+rough differen
+ating either a =s
+a special blue 
+instructions scr
+verted to Haxe
+e by J. Chen [1
+ties 
+edded =difficul
+ional menu, =w
+ay by clickin=g
+well as a full=y
+ods embedded, 
+le difference in
+tion =upon =th
+t show any 
+oning of an 
+ersion =does 
+ulty =choice 
+arge variety 
+ued by the 
+on and any 
+(especially 
+).  
+EVELS =OF 
+FL0W 
+mogeneity, 
+ment-related 
+ferent game 
+ontradicted 
+siderations. 
+own game 
+while =also 
+differences, 
+oices =were 
+oice mode 
+mechanics. 
+setup with 
+to =further 
+nd to seek 
+s =a =casual 
+ganism that 
+th =section) 
+e fluid-like 
+agined as a 
+he position 
+t =button =is 
+ganisms are 
+he =player¶s 
+omponents. 
+organisms 
+d difficulty 
+ame allows 
+t difficulty 
+special red 
+piece (one 
+reenshot in 
+e =based on 
+10]. 
+lty =choices 
+which could 
+g the right 
+y automatic 
+menu, and 
+n difficulty 
+e =players¶ 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5601
+v
+T
+w
+I
+t
+’
+I
+h
+w
+t
+i
+a
+l
+d
+m
+m
+i
+a
+S
+T
+f
+p
+n
+f
+t
+L
+w
+T
+M
+e
+p
+w
+s
+h
+6
+a
+p
+volition at arbit
+THYFTHYF =u
+whereas the dif
+Figure 5: 
+Instructions pro
+he right mouse
+Figure 6: ’iffic
+menu (left) and
+markers not pr
+and right gam
+’ynamic ’ifficu
+In order to au=t
+heuristic =check
+whether any oth
+o the player. If
+n =the =layer, a
+available, the d
+ayer down. T=h
+difficulty =was 
+meaning that th
+moved up on=e
+ntact body se=g
+another creatur
+Setup 	 Proce
+The study setup
+following =adju
+personality trai
+not of interest t
+feature intervie
+o omit due to t
+Latin square ra
+within-subjects
+The study was 
+M = 26.78, S=’
+effects =with 
+participants sai
+week, seven sai
+said that they 
+have =been gam
+6.64). Participa
+and =were =con
+population in G
+trary times dur
+us=e=s= a= f=i=v=e= p
+fficulty choice 
+Instructions fo
+ovided for the
+e button at any 
+culty choice inte
+d embedded (rig
+resent in the ga
+me assets:  Jen
+ulty Adjustment
+tomatically inc
+k =was =perfor
+her organisms 
+f there were no
+as= w=e=l=l= a=s= no
+difficulty level 
+he mechanism
+kept =as =orig
+he player¶s cre
+e layer if its =h
+gments) fell =o
+e.  
+edure 
+p duplicated th
+ustments =for b
+it questionnaire
+to this compari
+ews or a moti=o
+the between gr
+andomization w
+s conditions. 
+completed by 
+’ = 5.71, min=/
+notable =effec
+id they never 
+id they play up
+played more t
+ming since 1=3
+ants did not =re
+nveniently =sam
+Germany. The s
+ring game play
+point =difficult
+in fl0w is bina
+or the condition
+e condition me
+time to chang
+ 
+eraction styles f
+ght; red circles 
+me). Left backg
+ova Chen / that
+ts 
+crease difficult
+rmed =regularly
+or food items 
+o further other 
+o =more =than 
+was increased
+m for automati
+ginally =implem
+eature would a
+health status (=a
+one level due 
+he setup from 
+brevity: The =B
+es were skippe
+ison study. Stu
+on-based game
+roups mixed de
+was maintained
+18 participant
+/max = 20/45)
+ct =sizes =woul
+play video gam
+p to 3 hours pe
+than 21 hours 
+3.28 years on 
+eceive monetar
+mpled =mostly 
+study language
+y in fl0w was th
+y =choice =scal
+ry. 
+ 
+ embedded. 
+nu =were: ‡Cli
+e the level.·  
+for the conditio
+are clarification
+ground element
+tgamecompany
+y, a timer-bas
+y =to =determi
+were still visib
+organisms aliv
+two =food =item
+d by moving o
+cally decreasin
+mented =in fl0
+automatically b
+as expressed =b
+to an attack =b
+study 1 with t
+BP=N=S= a=n=d= TI
+ed, as they w=e
+dy 2 also did n
+e condition (sa
+esign of study 1
+d for the order 
+ts (7f, 11m, ag
+) to test whet=h
+ld =occur.= Fo
+mes in a typi=c
+r week and no
+per week. Th
+average =(S’ 
+ry compensatio
+from =a =stude
+e was English.
+hat 
+le, 
+ick 
+ 
+on 
+n 
+ts 
+. 
+ed 
+ne 
+ble 
+ve 
+ms 
+ne 
+ng 
+w, 
+be 
+by 
+by 
+he 
+PI 
+ere 
+not 
+afe 
+1). 
+of 
+ge: 
+her 
+our 
+cal 
+ne 
+ey 
+= 
+on 
+ent 
+Result
+There w
+the neg
+study 
+betwee
+similar
+on the
+show 
+presen
+contrad
+the PE
+(F(2,34
+sig.) w
+diff. be
+seen as
+needs 
+based 
+comple
+pairwis
+conditi
+means 
+dimens
+signific
+study 1
+interes
+remark
+conditi
+STU’Y
+(PANAS
+positive 
+negative
+compete
+presenc
+autonom
+relatedn
+intuitive
+interest 
+effort-im
+Tabl
+study
+and n
+The T
+(cf. =T
+repeati
+(F(2,34
+and fru
+Mauch
+diffs., 
+diff. be
+(p = 
+frustra
+wit=h th
+consid
+to mak
+liking 
+the =dif
+suppor
+ts 	 Analysis
+were no signif
+gative =affect s
+1 and sugges=t
+en the three c=o
+r. Also in agr=e
+e competence a
+a= s=i=m=i=l=a=r= p=ic
+nce =/ =immersio
+dicting the exp
+ENS autonomy
+4) = 4.17, p 
+with post-hoc p
+etween menu a
+s evidence to s
+satisfaction in 
+on =the =Che
+ement to the s
+se =comparison
+ion =in =study 
+in the embedd
+sions =relatedn
+cant difference
+1. Findings we
+st-enjoyment =a
+kable similarit
+ion, and no sig
+Y 2 
+S, PENS, IMI) 
+ affect  
+e affect 
+ence 
+e / immersion 
+my 
+ness  
+e control 
+enjoyment 
+mportance  
+le 3: Mean (M) 
+y 2. All items we
+neg. affect use m
+Within-subje
+TLX dimension
+Table =4) =show
+ing =the =findin
+4) = 6.47, p = 
+rustration (F(2
+hly =not =sig.) 
+with post-hoc
+etween embedd
+.011) =and =be
+ation dimension
+he results fro=m
+ering the game
+ke an effort t=o
+in order to mo
+fficulty =level 
+rted with the re
+ficant effects on
+cale (cf. Table
+ting again the 
+onditions, beca
+eement with st
+and presence 
+cture =with =the
+on in contrast 
+pectations. The
+dimension from
+ .024, gen. =Ș2
+pairwise compa
+and auto (p = .0
+support an incr
+the menu con
+en¶s =argument
+ignificant diffe
+n b=e=t=w=e=e=n= th
+1, while agai
+ded and the men
+ness =and intui
+es, as expected
+ere also repeate
+and =effort-imp
+ty =in =means, 
+gnificant differe
+embedded 
+[M (S’)]: 
+26.79 (3.57) 
+12.57 (2.65) 
+3.37 (.6) 
+2.67 (.62) 
+3.06 (.7) 
+1.69 (.66) 
+4.42 (.51) 
+3.67 (.5) 
+2.89 (.67) 
+and standard d
+ere recorded on
+mean sums of ite
+ects effects are i
+ns physical =de
+wed =no =signi
+ngs =from =stu
+.004, gen. Ș2 
+2,34) = 3.6, p
+dimensions =d
+c pairwise co=m
+ded and manua
+etween =embed
+n (p = .047). T
+m study 1, y
+e design of fl0w
+o chase the s=p
+ove one layer u
+accordingly). 
+esults from the
+n the positive a
+e 3), mirroring
+absence of l=a
+ause the mea=n
+tudy 1, the P=E
+/ =immersion d
+e =lack =of =an 
+to the menu 
+e significant dif
+m study 1 was2 = .05 [4], =M
+arisons confirm
+047). This find
+reased sense of
+ndition that wa
+ts, =providing 
+ference found i
+he =embedded
+n = =finding =ve
+nu conditions.
+itive =control= =s
+d, and in agre=e
+ed for the IMI d
+mportance,= wh
+including =the 
+ences. 
+menu 
+[M (S’)]: 
+a
+26.97 (5.65) =2
+12.13 (1.83) 
+3.47 (.49) =3
+2.6 (.77) =2
+3.17 (.67)
+ =2
+1.72 (.6) 
+4.35 (.39) =4
+3.82 (.36) =3
+2.69 (.58) =2
+deviation (S’) r
+n 5 pt. Likert sc
+em scores; rang
+indicated with (
+emand and =pe
+ificant =differe
+dy =1. =The T
+= .11, Mauchl
+ = .038, gen.
+did, =however, 
+mparisons show
+al on the effort
+dded =and =au
+This finding is 
+et it appears 
+w, as players a
+pecial food it=e
+up or down (wh
+That =argume
+e mental deman
+affect or on 
+g results of 
+arge effects 
+ns are very 
+ENS results 
+dimensions 
+effect =on 
+condition, 
+fference on 
+ confirmed 
+Mauchly not 
+ming a sig. 
+ding can be 
+f autonomy 
+s predicted 
+a =helpful 
+in post-hoc 
+and =auto 
+ery =similar 
+The PENS 
+showed =no 
+ement with 
+dimensions 
+hich =show 
+embedded 
+auto 
+[M (S’)]: 
+26.02 (5.72) 
+12.94 (1.99) 
+3.61 (.47) 
+2.63 (.7) 
+2.84 (.47)
+ 
+1.65 (.6) 
+4.56 (.45) 
+3.64 (.39) 
+2.71 (.39) 
+results of 
+cales (pos. 
+ge 10 - 50). 
+(
+). 
+erformance 
+nces, =also 
+TLX =effort 
+ly not sig.) 
+ Ș2 = .07, 
+show =sig. 
+wing a sig. 
+dimension 
+to =on =the 
+not in line 
+reasonable 
+are required 
+em of their 
+hich affects 
+ent =can =be 
+nd, and the 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5602
+t
+s
+A
+.0
+P
+e
+S
+(T
+p
+p
+e
+fr
+m
+te
+T
+T
+a
+r
+.
+a
+e
+s
+S
+s
+a
+1
+a
+d
+a
+i
+c
+s
+o
+e
+e
+a
+g
+f
+g
+’
+I
+g
+emporal =dema
+scores =for =the
+ANOVA return
+04, Mauchly 
+Pairwise =com
+embedded and 
+STU’Y 2 
+TLX) 
+physical demand 
+performance 
+effort  
+frustration  
+mental demand 
+emporal demand
+Table 4: The m
+the TLX in stu
+scales (range
+The ranking of
+after completi=o
+results on the =F
+18), although 
+and an Exact =W
+embedded with
+suggesting a m
+Figure 7: Ran
+Study 2 repeate
+study =1 =almo
+autonomy. The
+1 and 2 in the T
+are =supported 
+demand and tem
+a classical ‡tas
+n a worst po=s
+choices, high =t
+seen as adverse
+overcoming ch
+experiences (th
+experience =sca
+argument). At t
+game experienc
+from an awaren
+game difficulty
+’ISCUSSION 
+In this paper, 
+game =difficult
+and =dimension
+e =embedded =c
+ns a trend (F(2,
+not sig.) in t=h
+mparison =hints
+auto (p = .069)
+embedded
+[M (S’)]: 
+2.36 (1.03)
+13.87 (3.45
+8.28 (3.23)
+4.52 (2.25)
+8.52 (3.82)
+d =8.67 (3.36)
+ean (M) and sta
+udy 2. All items 
+e 1 to 20). Sig. e
+f all conditions
+on= o=f= t=h=e t=r=ia
+Friedman Rank
+embedded rec
+Wilcoxon-Pratt
+h auto shows a 
+edium effect si
+nking by partici
+study 2 (with 
+ed the specific
+ost =exactly. =W
+ere are signific
+TLX dimension
+by =differenc
+mporal deman
+k load index·,
+sition regardin
+task loads arg=u
+e, because – g
+hallenges in a g
+he similarity i=n
+ales =may =be 
+the same time, 
+ces. Either wa
+ness of possible
+y choice implem
+we presented 
+ty =choice =in
+ns, =which =sho
+condition =and 
+,34) = 3.24, p 
+he case of =tem
+s a=t= t=h=e= co
+) as the main c
+d =menu  
+[M (S’)]: 
+) =2.7 (1.07) 
+5) =13.81 (3.1=5
+)
+ =5.97 (2.36=)
+)
+ =3.8 (1.86) 
+) =7.91 (4.55=)
+) =7.37 (3.58=)
+andard deviatio
+were recorded 
+effects are indic
+s (cf. Figure =7
+als =does =not s
+k Sum Test (=Ȥ
+ceived the hi=g
+t Signed-Rank 
+trend (Z = 1.82
+ize). 
+ipants regardin
+the game fl0w).
+c player experi
+We =confirmed
+cant difference
+ns effort and fr
+es =in =means 
+d dimensions. 
+ these measure
+ng usability. =F
+uably need n=o
+iven the right 
+game generates
+n most PENS 
+interpreted =t
+frustrating con
+ay, game desig
+e frustrations t
+mentations. 
+two studies =o
+nteraction =mo
+ow =higher =me
+for =which =t
+ .051, gen. Ș2
+mporal =deman
+ontrast =betwe
+ause. 
+auto  
+[M (S’)]:
+2.72 (.89)
+5) =14.03 (2.7=7
+)
+ =6.76 (2.69)
+3.18 (1.94)
+) =7.56 (4.72)
+) =7.17 (3.34)
+on (S’) results 
+on 20 pt. Liker
+cated with (
+). 
+7) in compariso
+show =significa
+Ȥ2(2) = 3.44, p 
+ghest total sc=o
+Test comparin
+2, p = .08, r = .
+ 
+ng preference in
+. 
+ience items fro
+d =an =effect =o
+s between stud
+rustration, whi
+on =the ment
+If interpreted 
+es put embedd
+For game desi=g
+ot necessarily =b
+circumstances
+s positive play
+and IMI pla=y
+to =support =th
+ntrols can hind
+gners can bene
+riggered by the
+on the impact 
+odes =on =play
+an 
+he 2 = 
+nd. 
+en 
+7) 
+ 
+
+ 
+ 
+ 
+of 
+rt 
+on 
+ant 
+= 
+ore 
+ng 
+.3; 
+n 
+om 
+on 
+dy 
+ch 
+tal 
+as 
+ded 
+gn 
+be 
+s – 
+yer 
+yer 
+his 
+der 
+efit 
+eir 
+of 
+yer 
+experie
+presen
+discuss
+We =fo
+satisfac
+appear
+manua
+we cou
+immer
+nor =on
+reason
+indicat
+not =ha
+motiva
+experie
+on the 
+2 poin
+potenti
+that it r
+are not
+reach, 
+consid
+investi
+in =the 
+interfa
+closene
+measur
+selectio
+to be 
+guide g
+motion
+numbe
+influen
+strong 
+experie
+achiev
+presen
+While 
+cogniti
+[20], th
+results 
+unders
+betwee
+were n
+similar
+withou
+t=h=e ov
+compa
+as an i
+relevan
+in inter
+The =T
+becaus
+researc
+the =sen
+ence, focusing
+ce/immersion 
+sed based on re
+found =evidenc
+ction if no exp
+rs in line with 
+al difficulty cho
+uld neither fi=n
+sion in the ca
+n =any =other p
+able =exceptio
+ting that the =d
+ave =any =stron
+ation and affe
+ence. The sign
+TLX dimensi
+nt towards =the
+ial source of fr
+required when
+t always in the
+thereby =brea
+ered from a =u
+igations about 
+forms of =gam
+ces could help
+es=s= o=f= a=l=l= m
+res indicates =t
+on modality on
+small enough
+game designer
+n-based games
+ers =of =sensibl
+nced by diffic
+r=o=l=e= o=f= ’=’A
+ences that are a
+ed =when =not
+t, even if they 
+elements of =c
+ive and affec=t
+he suggested l
+t=h=a=t= a=r=e= as
+standing sugge
+en studies 1 an
+not accidental 
+rities =in =mean
+ut significant f
+verall =player e
+arison with the
+indicator that t
+nt player exper
+rpreting the lar
+TLX =as =a =cla
+se it has been 
+chers [24,38]. O
+nsitivity =of =th
+g on potential =e
+for which ou=t
+elated work. 
+ce =for =a =red
+plicit difficulty
+the expectatio
+oices in the oth
+nd a significa=n
+se of non-emb
+player =experie
+on= o=f= T=L=X= 
+differences in 
+ng =impact =on 
+ect; or in sho=r
+nificant differen
+ons mentioned
+e embedded =d
+rustration, due 
+n seeking out th
+e same position
+aking =interactio
+usability point
+how players pe
+me mechanic=a
+p clarify such 
+modalities =on 
+that the impa=c
+n the overall g
+h to= al=low for= 
+rs¶ choices of 
+s for health, f=o
+le =difficulty-re
+culty adjustmen
+A =/ =adaptivity
+at least compa
+table =manual 
+were well emb
+choice have =b
+tive engageme
+link to game =e
+s= l=a=r=g=e= a=s= a
+ests. The strong
+nd 2 suggests th
+for the genre o
+ns =across =cond
+findings indica
+experience =are
+e motion-based
+the employed 
+rience factors, 
+rge number of 
+assic =demand 
+used in the c=o
+Our study prov
+he =separate =di
+effects on auto
+tcome expecta
+duced =autono
+y choice is pres
+ons given the p
+her conditions.
+nt impact on 
+bedded difficu
+ence =measure
+measures =in 
+perceived auto
+the =overall e
+rt= o=n most= of 
+nces and trends
+d in the analys
+difficulty =choic
+to the consider
+he special food
+n and not alwa
+on =best =pract
+t of view. W=h
+erceive difficu
+al =elements an
+assumptions, t
+most =player 
+ct of the gam=e
+game experienc
+other conside
+modality. Wit
+or example, =w
+elated =variable
+nts, this sugg
+y =could =lead 
+arable to those 
+difficulty =ch
+bedded. 
+been linked t=o
+ent in learnin=g
+enjoyment may
+an =intuitive 
+g homogeneity
+hat these nega
+of casual game
+ditions =in =the
+ate that strong 
+e =unlikely =to 
+d group in stud
+measures did 
+adding to our 
+homogenous r
+measure =was
+ontext of game
+vides further ev
+imensions =in 
+onomy and 
+ations were 
+my =needs 
+sent, which 
+presence of 
+. However, 
+presence / 
+lty choices 
+(with =the 
+study =2), 
+onomy did 
+enjoyment, 
+f the game 
+s measured 
+sis of study 
+ce being =a 
+rable effort 
+d items that 
+ays in close 
+tices =when 
+hile further 
+ulty choices 
+nd =settings 
+the notable 
+experience 
+e difficulty 
+ce is likely 
+erations to 
+th complex 
+where large 
+es =can =be 
+ests that a 
+to =player 
+that can be 
+hoices =are 
+o increased 
+g scenarios 
+y not have 
+theoretical 
+y in results 
+tive results 
+es, and the 
+e =measures 
+effects on 
+exist. =The 
+dy 1 serves 
+pick up on 
+confidence 
+results. 
+s =included 
+es by other 
+vidence for 
+game user 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5603
+research. While it requires careful interpretation in games, 
+as desirable challenges may be part of the game design, it 
+can be seen as an asset in the young area of game user 
+research, where reliable psychometrics are still rare. 
+Limitations 	 Future Work 
+A number of limitations should be noted. Explicit feedback 
+to an adaptive system is an unusual game design element. A 
+further =study =that =investigates =the =framing =of =‡pre-play 
+settings· =(e.g. =settings =menu) =vs. =‡post-play =feedback· 
+might thus deliver interesting additional insights. However, 
+from our observation and =the =user responses during the 
+interviews, we gather that the menu-feedback condition was 
+seen as being similar to typical difficulty settings that are 
+usually accessible through a main menu. It is also not clear 
+in how far experiences related to flow are triggered in short 
+episodes of casual game-play, although other researchers 
+suggest =that =flow =can =emerge =from =a =broad =range =of 
+durations =of =captivating =activities =[11,17]. =More =highly 
+immersive, =longer-term =gaming =sessions =might =lead =to 
+different reactions to the offered difficulty choice modes.  
+A number of specific game design choices that were made 
+when preparing the games and setup offer opportunities for 
+further =investigations =in =alternative =design =choices. =The 
+point of intervention for the ’’A, for example, was set to 
+be =between =rounds =for =study =1, =whereas =continuous =or 
+sparser =adjustments =are =also =feasible. =Likewise, =if =an 
+adaptive =mechanism =is =present, =feedback =can =strongly 
+influence the ’’A settings, adjusting not only the specific 
+game mechanical variables, but also the estimated optimal 
+performance thresholds for an individual player (moving 
+from fixed threshold ’’A to an individual solution). Other 
+feedback mechanisms, such as (implicit) general affective 
+feedback, more specific technical feedback, or feedback on 
+multiple dimensions, may be taken into account, and other 
+intervals =for =providing =feedback =(or =other =modalities =to 
+express volition) could be evaluated. Because both games 
+were ‡casual·, many other game types offer opportunities 
+for further investigations on game difficulty choices. ’ue to 
+the =differences =between =the =embedded =difficulty =choice 
+modalities in study 1 and 2 (i.e., it was always available yet 
+required effort to attain in study 2, whereas it was only 
+available once per game round in study 1), further studies 
+might expand on our results by focusing on frequency and 
+ease of access as independent variables. 
+CONCLUSION 
+We presented an investigation of the impact of difficulty 
+adjustments =that =were =performed =either =through =manual 
+control via a classic selection menu, through an embedded 
+difficulty =choice, =or =with =an =automatic =heuristics-based 
+’’A =system, =on =game =user =experience. =With =prior 
+considerations regarding the impact based largely on flow 
+theory, we presented a transfer of the expectations to the 
+dimensions measured by validated game user research tools 
+rooted in self-determination theory. The expected effect on 
+autonomy was observed in the data based on a study with a 
+game of our own design, however, no impact on presence / 
+immersion could be found, which contradicted our outcome 
+expectations. In the interviews, many players expressed that 
+they prefer the presence of manual difficulty choices in 
+games, yet our participants were more likely to be positive 
+about ’’A than to be negative about it and did not remark 
+negatively =on =the =presence =of =’’A. =This =ambiguity, 
+together with a lack of notable differences on any resulting 
+game experience measure besides the PENS dimension of 
+autonomy, prompted us to repeat the study design with the 
+game fl0w. Because Chen employed the latter to argue for 
+the benefits of his concept of embedded (player-oriented) 
+difficulty choices, we aimed to double-check for potential 
+biases introduced with specific game design decisions of 
+our game. The findings were largely repeated, including the 
+surprisingly similar means across conditions on almost all 
+game experience dimensions. ’ue to the repeated absence 
+of effects in both studies, we find the evidence to be worth 
+reporting. Significant differences in the TLX dimensions of 
+effort and frustration in study 2 were found; these can be 
+explained by game design aspects of the embedded mode in 
+fl0w, which requires players to manually seek out special 
+game =objects =in =order =to =influence =the =game =difficulty. 
+Since =no =game =motivation =related =measure =besides 
+autonomy showed an impact between conditions in either 
+study, we conclude that in practical (casual) game design, 
+all versions could lead to a very similar game experience. 
+Our =findings =suggest =that =the =game =difficulty =choice 
+interaction mode in casual games might play a minor role 
+compared =to =other =game =design =choices. =These =could 
+therefore be prioritized by game designers. Letting other 
+considerations =influence =the =choice =of =game =difficulty 
+interaction =modality, =or =opting =for =common =and =simple 
+difficulty selection menus, appear to be reasonable choices. 
+In terms of game user research and arguments on game 
+design based in motivation theory, we could only partially 
+confirm our expectations, which appeared firmly rooted in 
+theory and intuitively logical. Hence, we can only support 
+the call for empirical investigations of game design theory 
+so that designers are enabled to make more certain, well-
+informed, and detailed decisions. 
+ACKNOWLE’GMENTS 
+We thank the GRAN’ NCE, the Klaus Tschira Stiftung=, as 
+well as the =Federal =Ministry =of =Education =and =Research, 
+Germany =(BMBF) =for =funding, =and =members =of =the 
+Interaction =Lab= =at =the =University =of =Saskatchewan, =the 
+’igital Media Lab at the University of Bremen, the original 
+THYFTHYF =developer =team, =as =well =as =all =study 
+participants, =Rodrigo =Vicencio-Moreira, =Jenny =Cramer, 
+Jenova Chen, and thatgamecompany for their kind support. 
+REFERENCES 
+1. =Ernest Adams. 2010. =Fundamentals of Game ’esign. 
+New Riders. 
+2. =Gazihan Alankus, Amanda Lazar, Matt May, and 
+Caitlin Kelleher. 2010. Towards customizable games 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5604
+for stroke rehabilitation. Proceedings of the 28th 
+international conference on Human factors in 
+computing systems, ACM, 2113–2122. 
+http://doi.org/10.1145/1753326.1753649 
+3. =Christine Bailey and Michael Katchabaw. 2005. An 
+experimental testbed to enable auto-dynamic difficulty 
+in modern video games. Proceedings of the 2005 
+GameOn North America Conference, 18–22. Retrieved 
+September 21, 2015 from 
+http://mmm.csd.uwo.ca/faculty/katchab/pubs/gameonn
+a2005_add.pdf 
+4. =Roger Bakeman. 2005. Recommended effect size 
+statistics for repeated measures designs. Behavior 
+Research Methods 37, 3: 379–384. 
+http://doi.org/10.3758/BF03192707 
+5. =Gary Bente. 2009. Making the implicit explicit. 
+Embedded measurement in serious games.  
+6. =Max Birk and Regan L. Mandryk. 2013. Control your 
+game-self: effects of controller type on enjoyment, 
+motivation, and personality in game. Proceedings of 
+the SIGCHI Conference on Human Factors in 
+Computing Systems, ACM, 685–694. 
+http://doi.org/10.1145/2470654.2470752 
+7. =Max V. Birk, Regan L. Mandryk, Matthew K. Miller, 
+and Kathrin M. Gerling. 2015. How Self-Esteem 
+Shapes Our Interactions with Play Technologies. 
+Proceedings of the 2015 Annual Symposium on 
+Computer-Human Interaction in Play, ACM, 35–45. 
+http://doi.org/10.1145/2793107.2793111 
+8. =Guillaume Chanel, Cyril Rebetez, Mireille 
+Bptrancourt, and Thierry Pun. 2008. Boredom, 
+engagement and anxiety as indicators for adaptation to 
+difficulty in games. Proceedings of the 12th 
+international conference on Entertainment and media 
+in the ubiquitous era, ACM, 13–17. 
+http://doi.org/10.1145/1457199.1457203 
+9. =’arryl Charles and Michaela Black. 2004. ’ynamic 
+player modeling: A framework for player-centered 
+digital games. Proc. of the International Conference on 
+Computer Games: Artificial Intelligence, ’esign and 
+Education, 29–35. Retrieved November 26, 2012 from 
+http://research.rmutp.ac.th/paper/cu/’ynamicPlayerMo
+delling.pdf 
+10. =Jenova Chen. 2006. fl0w - source code. Retrieved 
+September 25, 2015 from 
+http://www.thatgamecompany.com/forum/viewtopic.p
+hp?p=4255	sid=5af8dfad64831dfb41b7bc4e66c1a165
+#p4255 
+11. =Jenova Chen. 2007. Flow in games (and everything 
+else). Commun. ACM 50, 4: 31–34. 
+http://doi.org/10.1145/1232743.1232769 
+12. =Jenova Chen. Flow in Games. Retrieved September 19, 
+2011 from 
+http://jenovachen.com/flowingames/Flow_in_games_fi
+nal.pdf 
+13. =Ben Cowley, ’arryl Charles, Michaela Black, and Ray 
+Hickey. 2008. Toward an Understanding of Flow in 
+Video Games. Comput. Entertain. 6, 2: 20:1–20:27. 
+http://doi.org/10.1145/1371216.1371223 
+14. =Chris Crawford. 1984. The Art of Computer Game 
+’esign. Osborne/McGraw-Hill. 
+15. =John R. Crawford and Julie ’. Henry. 2004. The 
+Positive and Negative Affect Schedule (PANAS): 
+Construct validity, measurement properties and 
+normative data in a large non-clinical sample. British 
+Journal of Clinical Psychology 43, 3: 245–265. 
+16. =Mihaly Csikszentmihalyi. 1990. Flow: The Psychology 
+of Optimal Experience. Harper 	 Row, New York. 
+17. =Mihaly Csikszentmihalyi and K. Rathunde. 1992. The 
+measurement of flow in everyday life: toward a theory 
+of emergent motivation. Nebraska Symposium on 
+Motivation. Nebraska Symposium on Motivation 40: 
+57–97. 
+18. =Anders ’rachen, Alessandro Canossa, and Georgios N. 
+Yannakakis. 2009. Player modeling using self-
+organization in tomb raider: underworld. 
+Computational Intelligence and Games, 2009. CIG 
+2009. IEEE Symposium on, 1–8. 
+19. =’avid M. Erceg-Hurn and Vikki M. Mirosevich. 2008. 
+Modern robust statistical methods: An easy way to 
+maximize the accuracy and power of your research. 
+American Psychologist 63, 7: 591–601. 
+http://doi.org/10.1037/0003-066X.63.7.591 
+20. =Terri Flowerday and Gregory Schraw. 2003. Effect of 
+Choice on Cognitive and Affective Engagement. The 
+Journal of Educational Research 96, 4: 207–215. 
+http://doi.org/10.1080/00220670309598810 
+21. =Sandro Franceschini, Simone Gori, Milena Ruffino, 
+Simona Viola, Massimo Molteni, and Andrea Facoetti. 
+2013. Action Video Games Make ’yslexic Children 
+Read Better. Current Biology. 
+http://doi.org/10.1016/j.cub.2013.01.044 
+22. =Yue Gao and Regan L. Mandryk. 2012. The Acute 
+Cognitive Benefits of Casual Exergame Play. 
+Proceedings of the 2012 ACM annual conference on 
+Human Factors in Computing Systems, 1863–1872. 
+23. =Kathrin Maria Gerling, Frank Paul Schulte, Jan 
+Smeddinck, and Maic Masuch. 2012. Game ’esign for 
+Older Adults: Effects of Age-Related Changes on 
+Structural Elements of ’igital Games. In 
+Entertainment Computing - ICEC 2012, Marc 
+Herrlich, Rainer Malaka and Maic Masuch (eds.). 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5605
+Springer Berlin Heidelberg, 235–242. Retrieved 
+January 18, 2013 from 
+http://link.springer.com/chapter/10.1007/978-3-642-
+33542-6_20 
+24. =Kathrin M. Gerling, Kristen K. ’ergousoff, and Regan 
+L. Mandryk. 2013. Is Movement Better?: Comparing 
+Sedentary and Motion-based Game Controls for Older 
+Adults. Proceedings of Graphics Interface 2013, 
+Canadian Information Processing Society, 133–140. 
+Retrieved September 21, 2015 from 
+http://dl.acm.org/citation.cfm?id=2532129.2532153 
+25. =Kathrin M. Gerling, Regan L. Mandryk, Matthew 
+Miller, Michael R. Kalyn, Max Birk, and Jan ’. 
+Smeddinck. 2015. ’esigning Wheelchair-Based 
+Movement Games. ACM Trans. Access. Comput. 6, 2: 
+6:1–6:23. http://doi.org/10.1145/2724729 
+26. =Kathrin M. Gerling, Matthew Miller, Regan L. 
+Mandryk, Max Birk, and Jan Smeddinck. 2014. Effects 
+of Balancing for Physical Abilities on Player 
+Performance, Experience and Self-Esteem in 
+Exergames. CHI¶14: Proceedings of the 2014 CHI 
+Conference on Human Factors in Computing Systems. 
+Retrieved February 11, 2014 from 
+https://hci.usask.ca/uploads/331-paper122.pdf 
+27. =Kiel M. Gilleade and Alan ’ix. 2004. Using frustration 
+in the design of adaptive videogames. Proceedings of 
+the 2004 ACM SIGCHI International Conference on 
+Advances in computer entertainment technology, ACM, 
+228–232. http://doi.org/10.1145/1067343.1067372 
+28. =Hamilton A. Hernandez, T. C. Graham, ’arcy 
+Fehlings, et al. 2012. ’esign of an exergaming station 
+for children with cerebral palsy. Proceedings of the 
+2012 ACM annual conference on Human Factors in 
+Computing Systems, 2619–2628. Retrieved May 24, 
+2013 from http://dl.acm.org/citation.cfm?id=2208652 
+29. =Johan Huizinga. 2008. Homo ludens: proeve eener 
+bepaling van het spel-element der cultuur. Amsterdam 
+University Press. 
+30. =Robin Hunicke. 2005. The case for dynamic difficulty 
+adjustment in games. Proceedings of the 2005 ACM 
+SIGCHI International Conference on Advances in 
+computer entertainment technology, 429–433. 
+31. =Marshall G. Jones. 1998. Creating Electronic Learning 
+Environments: Games, Flow, and the User Interface. 
+Retrieved September 17, 2015 from 
+http://eric.ed.gov/?id=E’423842 
+32. =Arvid Kappas. 2010. Smile when you read this, 
+whether you like it or not: Conceptual challenges to 
+affect detection. IEEE Transactions on Affective 
+Computing, 1, 1: 38–41. 
+33. =Pamela M. Kato. 2012. Evaluating Efficacy and 
+Validating Games for Health. Games for Health 
+Journal 1, 1: 74–76. 
+http://doi.org/10.1089/g4h.2012.1017 
+34. =K. Kuikkaniemi, T. Laitinen, M. Turpeinen, T. Saari, I. 
+Kosunen, and N. Ravaja. 2010. The influence of 
+implicit and explicit biofeedback in first-person 
+shooter games. Proceedings of the 28th international 
+conference on Human factors in computing systems, 
+859–868. Retrieved August 17, 2012 from 
+http://dl.acm.org/citation.cfm?id=1753453 
+35. =E McAuley, T ’uncan, and V V Tammen. 1989. 
+Psychometric properties of the Intrinsic Motivation 
+Inventory in a competitive sport setting: a confirmatory 
+factor analysis. Research quarterly for exercise and 
+sport 60, 1: 48–58. 
+36. =Giovanni B. Moneta. 2012. On the Measurement and 
+Conceptualization of Flow. In Advances in Flow 
+Research, Stefan Engeser (ed.). Springer New York, 
+23–50. Retrieved September 17, 2015 from 
+http://link.springer.com/chapter/10.1007/978-1-4614-
+2359-1_2 
+37. =A. Quilici. 1994. Forming user models by 
+understanding user feedback. User Modeling and 
+User-Adapted Interaction 3, 4: 321–358. 
+38. =Leonard Reinecke, Ron Tamborini, Matthew Grizzard, 
+Robert Lewis, Allison Eden, and Nicholas ’avid 
+Bowman. 2012. Characterizing Mood Management as 
+Need Satisfaction: The Effects of Intrinsic Needs on 
+Selective Exposure and Mood Repair. Journal of 
+Communication 62, 3: 437–453. 
+http://doi.org/10.1111/j.1460-2466.2012.01649.x 
+39. =Scott Rigby and Richard Ryan. 2007. The Player 
+Experience of Need Satisfaction(PENS): 
+an applied model and methodology for understanding 
+key components of the player experience.  
+40. =Scott Rigby and Richard Ryan. 2011. Glued to Games: 
+How Video Games ’raw Us In and Hold Us 
+Spellbound. Praeger. 
+41. =Ute Ritterfeld, Michael Cody, and Peter Vorderer. 
+2009. Serious Games: Mechanisms and Effects. 
+Routledge. 
+42. =Richard M. Ryan, C. Scott Rigby, and Andrew 
+Przybylski. 2006. The Motivational Pull of Video 
+Games: A Self-’etermination Theory Approach. 
+Motivation and Emotion 30, 4: 344–360. 
+http://doi.org/10.1007/s11031-006-9051-8 
+43. =Katie Salen and Eric Zimmerman. 2003. Rules of play: 
+game design fundamentals. MIT Press, Cambridge, 
+Mass. 
+44. =Rosa Garcta Sinchez, Alasdair G. Thin, Jannicke 
+Baalsrud Hauge, et al. 2012. Value Propositions for 
+Serious Games in Health and Well-Being. In Serious 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5606
+Games ’evelopment and Applications, Minhua Ma, 
+Manuel Fradinho Oliveira, Jannicke Baalsrud Hauge, 
+Heiko ’uin and Klaus-’ieter Thoben (eds.). Springer 
+Berlin Heidelberg, 150–157. Retrieved July 5, 2013 
+from http://link.springer.com/chapter/10.1007/978-3-
+642-33687-4_12 
+45. =Thomas B. Sheridan. 2001. Rumination on automation, 
+1998. Annual Reviews in Control 25: 89–97. 
+http://doi.org/10.1016/S1367-5788(01)00009-8 
+46. =Jan ’avid Smeddinck, Marc Herrlich, and Rainer 
+Malaka. 2015. Exergames for Physiotherapy and 
+Rehabilitation: A Medium-term Situated Study of 
+Motivational Aspects and Impact on Functional Reach. 
+Proceedings of the 33rd Annual ACM Conference on 
+Human Factors in Computing Systems, ACM, 4143–
+4146. http://doi.org/10.1145/2702123.2702598 
+47. =Jan Smeddinck, Sandra Siegel, and Marc Herrlich. 
+2013. Adaptive ’ifficulty in Exergames for 
+Parkinson¶s disease Patients. Proceedings of Graphics 
+Interface 2013. 
+48. =Penelope Sweetser and Peta Wyeth. 2005. GameFlow: 
+A Model for Evaluating Player Enjoyment in Games. 
+Comput. Entertain. 3, 3: 3–3. 
+http://doi.org/10.1145/1077246.1077253 
+49. =Jane Webster and And Others. 1993. The 
+’imensionality and Correlates of Flow in Human-
+Computer Interactions. Computers in Human Behavior 
+9, 4: 411–26. 
+50. =Philip Zigoris and Yi Zhang. 2006. Bayesian adaptive 
+user profiling with explicit 	 implicit feedback. 
+Proceedings of the 15th ACM international conference 
+on Information and knowledge management, ACM, 
+397–404. http://doi.org/10.1145/1183614.1183672 
+ 
+ Engaging Players in Games=#chi4good, CHI 2016, San Jose, CA, USA
+5607
