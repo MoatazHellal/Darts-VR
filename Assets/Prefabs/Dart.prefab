@@ -298,8 +298,8 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 1.01
+  MinDistance: 3
+  MaxDistance: 15
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -387,6 +387,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DartGrip
   grabPoint: {fileID: 9208407030518933793}
+  canGrab: 1
 --- !u!114 &7354838227644206804
 MonoBehaviour:
   m_ObjectHideFlags: 0
