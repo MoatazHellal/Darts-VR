@@ -396,10 +396,6 @@ public class DartHandGrabber : HandTrackingBehaviour
     {
         var dart = held;
 
-        held = null;
-
-        HeldDarts.Remove(dart);
-
         if (dart == null)
             return;
 
@@ -408,6 +404,18 @@ public class DartHandGrabber : HandTrackingBehaviour
                 samples,
                 velocityWindow
             ) * throwForce;
+        
+        var canceled = false;
+        var horizontal = new Vector3(velocity.x, 0f, velocity.z);
+        if (horizontal.sqrMagnitude < 1f)
+        {
+            CancelHeldDart("AccidentalRelease");
+            canceled = true;            
+        }
+        
+        held = null;
+
+        HeldDarts.Remove(dart);
 
         if (dart.TryGetComponent<ThrowData>(
             out var throwData))
@@ -428,7 +436,7 @@ public class DartHandGrabber : HandTrackingBehaviour
 
             // Original feedback mechanism
 
-            if (feedbackModule != null)
+            if (feedbackModule != null && !canceled)
             {
                 feedbackModule.OnReleased(
                     throwData
