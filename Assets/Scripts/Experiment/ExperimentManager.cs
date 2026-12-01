@@ -12,7 +12,8 @@ public enum ExperimentPhase
     Break,
     SecondCondition,
     Completed,
-    Error
+    Error,
+    Familiarization
 }
 
 public class ExperimentManager : MonoBehaviour
@@ -28,6 +29,9 @@ public class ExperimentManager : MonoBehaviour
     private int trialsPerCondition = 20;
 
     [SerializeField, Min(0f)]
+    private float familiarizationDuration = 300f;
+
+    [SerializeField, Min(0f)]
     private float preparationDuration = 10f;
 
     [SerializeField, Min(0f)]
@@ -41,6 +45,7 @@ public class ExperimentManager : MonoBehaviour
 
     private double phaseEndTime;
     private bool initialized;
+    private bool familiarizationCompleted;
 
     public ExperimentPhase CurrentPhase { get; private set; }
         = ExperimentPhase.WaitingForHands;
@@ -67,7 +72,8 @@ public class ExperimentManager : MonoBehaviour
     {
         get
         {
-            if (CurrentPhase != ExperimentPhase.Preparation &&
+            if (CurrentPhase != ExperimentPhase.Familiarization &&
+                CurrentPhase != ExperimentPhase.Preparation &&
                 CurrentPhase != ExperimentPhase.Break)
             {
                 return 0f;
@@ -121,6 +127,7 @@ public class ExperimentManager : MonoBehaviour
         }
 
         if (trialsPerCondition < 1 ||
+            familiarizationDuration < 0f ||
             preparationDuration < 0f ||
             breakDuration < 0f)
         {
@@ -130,6 +137,7 @@ public class ExperimentManager : MonoBehaviour
 
         // Synchronize session configuration
         SessionSettings.TrialsPerCondition = trialsPerCondition;
+        SessionSettings.FamiliarizationDuration = familiarizationDuration;
         SessionSettings.PreparationDuration = preparationDuration;
         SessionSettings.BreakDuration = breakDuration;
 
@@ -152,6 +160,7 @@ public class ExperimentManager : MonoBehaviour
         Debug.Log("Participant: " + SessionSettings.ParticipantId);
         Debug.Log("Order: " + SessionSettings.ConditionOrder);
         Debug.Log("Trials per condition: " + trialsPerCondition);
+        Debug.Log("Familiarization: " + familiarizationDuration + " s");
         Debug.Log("Preparation: " + preparationDuration + " s");
         Debug.Log("Break: " + breakDuration + " s");
         Debug.Log("Waiting for hand tracking...");
@@ -168,6 +177,24 @@ public class ExperimentManager : MonoBehaviour
 
                 if (IsDominantHandTracked())
                 {
+                    if (!familiarizationCompleted &&
+                        familiarizationDuration > 0f)
+                    {
+                        StartFamiliarization();
+                    }
+                    else
+                    {
+                        StartPreparation();
+                    }
+                }
+
+                break;
+
+            case ExperimentPhase.Familiarization:
+
+                if (RemainingTime <= 0f)
+                {
+                    familiarizationCompleted = true;
                     StartPreparation();
                 }
 
@@ -233,6 +260,36 @@ public class ExperimentManager : MonoBehaviour
     }
 
     // ==========================================
+    // FAMILIARIZATION
+    // ==========================================
+
+    private void StartFamiliarization()
+    {
+        experienceModeManager.DisableAllModes();
+
+        CurrentCondition = "";
+
+        if (!trialRecorder.BeginFreePractice())
+        {
+            FailExperiment(
+                "Could not start familiarization."
+            );
+
+            return;
+        }
+
+        phaseEndTime =
+            Time.realtimeSinceStartupAsDouble +
+            familiarizationDuration;
+
+        SetPhase(ExperimentPhase.Familiarization);
+
+        Debug.Log("===== FAMILIARIZATION STARTED =====");
+        Debug.Log("Duration: " + familiarizationDuration + " seconds");
+        Debug.Log("Free practice enabled. CSV recording disabled.");
+    }
+
+    // ==========================================
     // PREPARATION
     // ==========================================
 
@@ -240,6 +297,22 @@ public class ExperimentManager : MonoBehaviour
     {
         trialRecorder.StopRecording();
         experienceModeManager.DisableAllModes();
+
+        // Cancel any dart still held after familiarization
+        DartHandGrabber[] grabbers =
+            FindObjectsByType<DartHandGrabber>(
+                FindObjectsSortMode.None
+            );
+
+        foreach (DartHandGrabber grabber in grabbers)
+        {
+            if (grabber.HeldDart != null)
+            {
+                grabber.CancelHeldDart(
+                    "FamiliarizationEnded"
+                );
+            }
+        }
 
         CurrentCondition = "";
 

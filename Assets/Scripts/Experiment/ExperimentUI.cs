@@ -83,6 +83,10 @@ public class ExperimentUI : MonoBehaviour
                 ShowWaitingForHands();
                 break;
 
+            case ExperimentPhase.Familiarization:
+                ShowFamiliarization();
+                break;
+
             case ExperimentPhase.Preparation:
                 ShowPreparation();
                 break;
@@ -132,6 +136,33 @@ public class ExperimentUI : MonoBehaviour
         );
 
         timerText.gameObject.SetActive(false);
+    }
+
+    // ==========================================
+    // FAMILIARIZATION
+    // ==========================================
+
+    private void ShowFamiliarization()
+    {
+        experimentPanel.SetActive(false);
+        progressHUD.SetActive(true);
+
+        hudConditionText.text = Translate(
+            "ENTRAÎNEMENT",
+            "PRACTICE"
+        );
+
+        trialCounterText.text = FormatTime(
+            experimentManager.RemainingTime
+        );
+
+        float duration = SessionSettings.FamiliarizationDuration;
+
+        progressBarFill.fillAmount = duration > 0f
+            ? Mathf.Clamp01(
+                experimentManager.RemainingTime / duration
+            )
+            : 0f;
     }
 
     // ==========================================

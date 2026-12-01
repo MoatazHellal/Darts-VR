@@ -3754,9 +3754,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 24
+  m_fontSizeMax: 36
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -3768,7 +3768,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -5531,7 +5531,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -200, y: -100}
+  m_AnchoredPosition: {x: -450, y: -250}
   m_SizeDelta: {x: 320, y: 150}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1582780795
@@ -6264,9 +6264,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExperimentManager
   trialRecorder: {fileID: 1892350969}
   experienceModeManager: {fileID: 1506799592}
-  trialsPerCondition: 3
-  preparationDuration: 5
-  breakDuration: 10
+  trialsPerCondition: 20
+  familiarizationDuration: 300
+  preparationDuration: 10
+  breakDuration: 120
   simulateHandTracking: 1
 --- !u!4 &1748330907
 Transform:

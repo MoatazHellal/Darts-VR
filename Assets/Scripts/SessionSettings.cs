@@ -38,6 +38,7 @@ public static class SessionSettings
 
     // Experimental configuration
     public static int TrialsPerCondition = 20;
+    public static float FamiliarizationDuration = 300f;
     public static float PreparationDuration = 10f;
     public static float BreakDuration = 120f;
 
