@@ -303,6 +303,7 @@ MonoBehaviour:
   panelWelcome: {fileID: 70295449}
   panelHandSelection: {fileID: 1981530531}
   panelModeSelection: {fileID: 1697840048}
+  ParticipantNumber: -1
 --- !u!1 &70295449
 GameObject:
   m_ObjectHideFlags: 0
