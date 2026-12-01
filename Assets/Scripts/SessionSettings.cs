@@ -43,7 +43,7 @@ public static class SessionSettings
     public static float BreakDuration = 120f;
 
     // Development mode
-    public static bool IsTestMode = true;
+    public static bool IsTestMode = false;
 
     // Initialize a new experimental session
     public static void InitializeSession(int participantNumber = -1)
