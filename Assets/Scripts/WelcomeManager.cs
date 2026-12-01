@@ -8,6 +8,7 @@ public class WelcomeManager : MonoBehaviour
     public GameObject panelWelcome;
     public GameObject panelHandSelection;
     public GameObject panelModeSelection;
+    public int ParticipantNumber = -1;
 
     private bool isLoading = false;
 
@@ -86,7 +87,7 @@ public class WelcomeManager : MonoBehaviour
         isLoading = true;
 
         // Automatic participant ID and counterbalancing
-        SessionSettings.InitializeSession();
+        SessionSettings.InitializeSession(ParticipantNumber);
 
         Debug.Log("Loading NewScene...");
 

@@ -46,7 +46,7 @@ public static class SessionSettings
     public static bool IsTestMode = true;
 
     // Initialize a new experimental session
-    public static void InitializeSession()
+    public static void InitializeSession(int participantNumber = -1)
     {
         // Select the appropriate counter
         string counterKey = IsTestMode
@@ -54,8 +54,15 @@ public static class SessionSettings
             : ParticipantCounterKey;
 
         // Generate participant number
-        ParticipantNumber =
-            PlayerPrefs.GetInt(counterKey, 0) + 1;
+        if (participantNumber < 0)
+        {
+            ParticipantNumber =
+                PlayerPrefs.GetInt(counterKey, 0) + 1;
+        }
+        else
+        {
+            ParticipantNumber = participantNumber;
+        }
 
         // Generate participant identifier
         ParticipantId = IsTestMode
