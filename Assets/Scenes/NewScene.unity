@@ -6354,10 +6354,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExperimentManager
   trialRecorder: {fileID: 1892350969}
   experienceModeManager: {fileID: 1506799592}
-  trialsPerCondition: 40
-  familiarizationDuration: 180
+  trialsPerCondition: 10
+  familiarizationDuration: 60
   preparationDuration: 10
-  breakDuration: 300
+  breakDuration: 10
   simulateHandTracking: 1
 --- !u!4 &1748330907
 Transform:
