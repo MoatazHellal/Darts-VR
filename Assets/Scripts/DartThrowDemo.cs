@@ -224,7 +224,7 @@ public class DartThrowDemo : MonoBehaviour
     }
 
     /// <summary>
-    /// Pinch rotation that orients the dart along <paramref name="velocity"/> (no hand roll)
+    /// Pinch rotation that orients the dart along
     /// </summary>
     private Quaternion PinchRotation(Vector3 velocity, Pose grip)
     {
@@ -312,7 +312,6 @@ public class DartThrowDemo : MonoBehaviour
         swingUp = Vector3.ProjectOnPlane(Vector3.up, swingForward).normalized;
         elbow = release - swingUp * forearmLength;
         omega = handSpeed / forearmLength;
-        // Linear acceleration from 0 to omega covers 0.5 * omega * duration radians
         forwardDuration = 2f * Mathf.Abs(aimAngle * Mathf.Deg2Rad) / omega;
         followDuration = 2f * Mathf.Abs(followThroughAngle * Mathf.Deg2Rad) / omega;
     }
