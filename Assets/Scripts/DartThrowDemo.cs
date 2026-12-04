@@ -1,5 +1,5 @@
-using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.XR.Hands;
 
@@ -31,15 +31,13 @@ public class DartThrowDemo : MonoBehaviour
     private float dartSpeed = 6f;
 
     [SerializeField] private float forearmLength = 0.35f;
+    [Tooltip("Forearm angle (deg) held during the aim, and where the forward swing starts")]
     [SerializeField] private float aimAngle = -25f;
-    [SerializeField] private float windupAngle = -75f;
     [SerializeField] private float followThroughAngle = 40f;
     [SerializeField] private float wristFollow = 0.5f;
-    [SerializeField] private float handRoll = 0f;
     [SerializeField] private float aimDuration = 0.6f;
-    [SerializeField] private float backswingDuration = 0.35f;
     [SerializeField] private float fingerOpenDuration = 0.06f;
-    
+
     [Header("Alignment")]
     [SerializeField] private DartHandGrabber dartGrabber;
     [SerializeField] private float positionTolerance = 0.04f;
@@ -49,8 +47,7 @@ public class DartThrowDemo : MonoBehaviour
     private float alignProgress = 0f;
 
     // Only used for estimating the grabber movement speed
-    private readonly System.Collections.Generic.List<DartMath.Sample> swingSamples =
-        new System.Collections.Generic.List<DartMath.Sample>(16);
+    private readonly List<DartMath.Sample> swingSamples = new List<DartMath.Sample>(16);
 
     private Transform[] joints;
     private Pose[] sample;
@@ -66,7 +63,7 @@ public class DartThrowDemo : MonoBehaviour
     private float omega;
     private float forwardDuration;
     private float followDuration;
-    
+
     private Coroutine currentRoutine;
     private Rigidbody currentDart;
 
@@ -107,7 +104,7 @@ public class DartThrowDemo : MonoBehaviour
     private void Update()
     {
         if (!Enabled) return;
-        
+
         if (dartGrabber.HeldDart != null)
         {
             if (!wasHoldingDart)
@@ -128,7 +125,7 @@ public class DartThrowDemo : MonoBehaviour
         StopDemo();
         currentRoutine = StartCoroutine(PlayRoutine());
     }
-    
+
     /// <summary>
     /// Stops the current demo and removes what it left in the scene
     /// </summary>
@@ -149,11 +146,11 @@ public class DartThrowDemo : MonoBehaviour
         if (ghostHand != null) ghostHand.gameObject.SetActive(false);
         alignProgress = 0f;
     }
-    
+
     private void OnDisable() => StopDemo();
 
     /// <summary>
-    /// The routine that generate the swing and plays the movement
+    /// The routine that generates the swing and plays the movement
     /// </summary>
     /// <returns>Enumerator for a coroutine</returns>
     private IEnumerator PlayRoutine()
@@ -172,20 +169,20 @@ public class DartThrowDemo : MonoBehaviour
         var grip = new Pose(holdPosition, holdRotation);
 
         var velocity = SolveReleaseVelocity(release, grip);
-        releasePinchRotation = DartMath.DartRotation(velocity, handRoll, localDartRotationOffset) * Quaternion.Inverse(grip.rotation);
+        releasePinchRotation = PinchRotation(velocity, grip);
         CalibrateSwing(release, velocity);
 
-        var releaseTime = aimDuration + backswingDuration + forwardDuration;
+        var releaseTime = aimDuration + forwardDuration;
         var endTime = releaseTime + followDuration + 0.3f;
 
         ghostHand.gameObject.SetActive(true);
-        
-        Hold(dart, PoseGhost(GhostAngle(0f, -releaseTime), 0f), grip);
+
+        Hold(dart, PoseGhost(SwingAngle(-releaseTime), 0f), grip);
         if (dartGrabber != null)
             yield return WaitForAlignment(dart.transform);
-        
+
         var released = false;
-        
+
         for (var time = 0f; time <= endTime; time += Time.deltaTime)
         {
             var relativeTime = time - releaseTime;
@@ -197,19 +194,19 @@ public class DartThrowDemo : MonoBehaviour
                 dart.linearVelocity = velocity;
                 dart.angularVelocity = Vector3.zero;
                 released = true;
-                
+
                 Destroy(dart.gameObject, dartLifetime);
                 currentDart = null;
             }
 
             var open = relativeTime <= 0f ? 0f : Mathf.Clamp01(relativeTime / fingerOpenDuration);
-            var pinch = PoseGhost(GhostAngle(time, relativeTime), open);
+            var pinch = PoseGhost(SwingAngle(relativeTime), open);
             if (!released) Hold(dart, pinch, grip);
             yield return null;
         }
 
         ghostHand.gameObject.SetActive(false);
-        currentRoutine = null;  
+        currentRoutine = null;
     }
 
     /// <summary>
@@ -227,6 +224,14 @@ public class DartThrowDemo : MonoBehaviour
     }
 
     /// <summary>
+    /// Pinch rotation that orients the dart along <paramref name="velocity"/> (no hand roll)
+    /// </summary>
+    private Quaternion PinchRotation(Vector3 velocity, Pose grip)
+    {
+        return DartMath.DartRotation(velocity, 0f, localDartRotationOffset) * Quaternion.Inverse(grip.rotation);
+    }
+
+    /// <summary>
     /// Finds the release velocity that puts the dart's tip on the bullseye.
     /// Iterative, because the aim point depends on the dart's orientation at impact,
     /// which depends on the velocity.
@@ -237,10 +242,8 @@ public class DartThrowDemo : MonoBehaviour
         var flightTime = 0.4f;
         for (var i = 0; i < 5; i++)
         {
-            var pinchRotation = DartMath.DartRotation(velocity, handRoll, localDartRotationOffset) *
-                                Quaternion.Inverse(grip.rotation);
-            var dartPosition = release + pinchRotation * grip.position;
-            var impactRotation = DartMath.DartRotation(velocity + Physics.gravity * flightTime, handRoll,
+            var dartPosition = release + PinchRotation(velocity, grip) * grip.position;
+            var impactRotation = DartMath.DartRotation(velocity + Physics.gravity * flightTime, 0f,
                 localDartRotationOffset);
             var aim = bullseye.position - impactRotation * dartTipOffset;
             velocity = DartMath.SolveVelocity(aim - dartPosition, dartSpeed, out flightTime);
@@ -269,29 +272,13 @@ public class DartThrowDemo : MonoBehaviour
         SetupSwing(release, velocityNormalized, handSpeed);
     }
 
-
     /// <summary>
-    /// Swing angle at time <paramref name="time"/>: hold at the aim angle, ease back to the windup,
-    /// then the forward swing and follow-through. <paramref name="relativeTime"/> is the time relative to release.
+    /// Forearm angle (rad) at <paramref name="relativeTime"/> from the release.
+    /// Before the forward swing it stays clamped at the aim angle, so it also covers the aim hold.
+    /// The forward swing accelerates to omega at release, the follow-through decelerates to 0.
     /// </summary>
-    /// <param name="time">Time of the movement</param>
-    /// <param name="relativeTime">Relative time of the release</param>
-    /// <returns>Angle of the ghost hand</returns>
-    private float GhostAngle(float time, float relativeTime)
-    {
-        var aimRad = aimAngle * Mathf.Deg2Rad;
-        if (time < aimDuration) return aimRad;
-        if (time < aimDuration + backswingDuration)
-            return Mathf.Lerp(aimRad, windupAngle * Mathf.Deg2Rad,
-                Mathf.SmoothStep(0f, 1f, (time - aimDuration) / backswingDuration));
-        return SwingAngle(relativeTime);
-    }
-
-    /// <summary>
-    /// Angle of the movement based on the time in the movement
-    /// </summary>
-    /// <param name="relativeTime">Time in the movement</param>
-    /// <returns>Angle of the movement</returns>
+    /// <param name="relativeTime">Time relative to the release</param>
+    /// <returns>Angle of the forearm</returns>
     private float SwingAngle(float relativeTime)
     {
         if (relativeTime <= 0f)
@@ -325,7 +312,8 @@ public class DartThrowDemo : MonoBehaviour
         swingUp = Vector3.ProjectOnPlane(Vector3.up, swingForward).normalized;
         elbow = release - swingUp * forearmLength;
         omega = handSpeed / forearmLength;
-        forwardDuration = 2f * Mathf.Abs(windupAngle * Mathf.Deg2Rad) / omega;
+        // Linear acceleration from 0 to omega covers 0.5 * omega * duration radians
+        forwardDuration = 2f * Mathf.Abs(aimAngle * Mathf.Deg2Rad) / omega;
         followDuration = 2f * Mathf.Abs(followThroughAngle * Mathf.Deg2Rad) / omega;
     }
 
@@ -391,7 +379,7 @@ public class DartThrowDemo : MonoBehaviour
         var pose = DartMath.Compose(pinch, localGrip);
         dart.transform.SetPositionAndRotation(pose.position, pose.rotation);
     }
-    
+
     /// <summary>
     /// Waits until the participant's dart matches the ghost dart for a duration
     /// </summary>
